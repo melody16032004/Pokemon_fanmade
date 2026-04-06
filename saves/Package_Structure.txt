@@ -1,0 +1,48 @@
+src/
+│
+├── main/                                   # Hệ thống cốt lõi của game
+│   ├── main.Main.java                      # Điểm bắt đầu chạy game
+│   ├── main.GamePanel.java                 # Vòng lặp game (Game Loop) & Quản lý màn hình
+│   ├── main.KeyHandler.java                # Nhận phím từ người chơi
+│   ├── main.CollisionChecker.java          # Xử lý va chạm vật lý
+│   └── main.UIDebugger.java                # Khung Debug hiển thị tọa độ/UI
+│
+├── Entity/                                 # Các thực thể sống trên bản đồ
+│   ├── Entity.Player.java                  # Quản lý nhân vật chính
+│   ├── Entity.PlayerMovementHandler.java
+│   ├── Entity.PlayerRenderHandler.java
+│   └── Entity.Trainer.java                 # Khung dữ liệu cho NPC/Kẻ địch
+│
+├── world/                                  # Môi trường, Bản đồ & Tương tác
+│   ├── World.Tile.java                     # Cấu trúc 1 ô gạch
+│   ├── World.AnimatedTile.java
+│   ├── World.MapLayer.java
+│   ├── World.TileManager.java              # Load & Vẽ Map
+│   ├── World.TeleportData.java             # Dữ liệu chuyển map/cửa
+│   ├── World.EnvironmentManager.java       # Ngày/Đêm, Thời tiết
+│   ├── World.GrassEffect.java              # Hiệu ứng đạp cỏ
+│   ├── World.MiniMap.java                  # Bản đồ thu nhỏ
+│   ├── World.EncounterManager.java         # Quản lý xuất hiện quái rừng
+│   └── EncounterMethod.java                # (Enum) Bụi cỏ, Câu cá, Lướt sóng...
+│
+├── Pokemon/                                # Toàn bộ Data và Logic nội bộ của con Pokemon
+│   ├── Pokemon.java                        # Thực thể 1 con Pokemon cụ thể
+│   ├── PokemonBase.java                    # Chỉ số gốc (Pikachu, Bulbasaur...)
+│   ├── PokemonPokedex.java                 # Cuốn từ điển load từ CSV
+│   ├── Move.java                           # Chiêu thức
+│   ├── TypeChart.java                      # Bảng khắc hệ
+│   ├── PokemonType.java                    # (Enum) Lửa, Nước, Cỏ...
+│   ├── MoveCategory.java                   # (Enum) Vật lý, Đặc biệt, Trạng thái
+│   ├── GrowthRate.java                     # (Enum) Tốc độ lên cấp
+│   ├── StatType.java                       # (Enum) HP, Atk, Def...
+│   └── EvolveCondition.java                # (Enum) Điều kiện tiến hóa
+│
+└── battle/                                 # Hệ thống Chiến đấu (Turn-based)
+    ├── Battle.BattleManager.java           # Tổng quản lý Trận đánh
+    ├── Battle.BattleInputHandler.java      # Nhận phím lúc đánh nhau
+    ├── Battle.BattleUpdateHandler.java     # Xử lý frame by frame lúc đánh
+    ├── Battle.BattleRenderer.java          # Vẽ cảnh nền, Pokemon lúc đánh
+    ├── Battle.BattleUIRenderer.java        # Vẽ khung máu, menu
+    ├── Battle.BattleTextRenderer.java      # Thuật toán vẽ chữ & rớt dòng
+    ├── Battle.BattleAssets.java            # Load ảnh/UI riêng cho Trận đánh
+    └── DamageCalculator.java               # Cỗ máy tính toán sát thương

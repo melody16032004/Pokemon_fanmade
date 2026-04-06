@@ -1,0 +1,39 @@
+16078: va chạm cỏ
+16079: va chạm hang
+16094: va chạm nước
+
+Thêm logic move: Pursuit khi làm switch-in/out
+
+--------------------------------------------------------------------------------------
+///
+/// TOOLTIP
+///
+--------------------------------------------------------------------------------------
+public void draw(Graphics2D g2) {
+    // Lấy tọa độ chuột thật chuẩn
+    int mx = GameUtils.getMouseX();
+    int my = GameUtils.getMouseY();
+
+    // 1. BIẾN NHỚ TẠM (LUÔN RESET VỀ NULL MỖI FRAME)
+    String textCanHien = null;
+
+    // ... bắt đầu vẽ nền, vẽ ảnh ...
+--------------------------------------------------------------------------------------
+    // ... code đang vẽ cái nút ...
+    int btnX = 100, btnY = 100, btnW = 50, btnH = 50;
+    g2.drawImage(icon, btnX, btnY, btnW, btnH, gp);
+
+    // 2. TẠO HITBOX VÀ KIỂM TRA CHUỘT
+    Rectangle hitbox = new Rectangle(btnX, btnY, btnW, btnH);
+    if (hitbox.contains(mx, my)) {
+        textCanHien = "Chữ muốn hiện ra nè sếp"; // Bắt được chuột rồi, gán chữ để dành!
+    }
+--------------------------------------------------------------------------------------
+    // ... một đống code vẽ biểu đồ, chữ, hệ khắc chế...
+
+        // 3. TRÙM CUỐI: VẼ TOOLTIP NỔI LÊN TRÊN CÙNG
+        if (textCanHien != null) {
+            TooltipUI.drawIconTooltip(g2, gp, textCanHien, mx, my);
+        }
+    } // Hết hàm draw()
+--------------------------------------------------------------------------------------

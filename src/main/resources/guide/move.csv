@@ -1,0 +1,421 @@
+ID,Name,Type,Category,Power,Accuracy,PP,Priority,Target,EffectChance,Description,Contact
+1,Pound,NORMAL,PHYSICAL,40,100,35,0,SelectedTarget,0,"Pounds the foe with forelegs or tail.",TRUE
+2,Karate Chop,FIGHTING,PHYSICAL,50,100,25,0,SelectedTarget,0,"A chopping attack with a high critical-hit ratio.",TRUE
+3,Double Slap,NORMAL,PHYSICAL,15,85,10,0,SelectedTarget,0,"Hits 2-5 times in one turn.",TRUE
+4,Comet Punch,NORMAL,PHYSICAL,18,85,15,0,SelectedTarget,0,"Hits 2-5 times in one turn.",TRUE
+5,Mega Punch,NORMAL,PHYSICAL,80,85,20,0,SelectedTarget,0,"A powerful punch.",TRUE
+6,Pay Day,NORMAL,PHYSICAL,40,100,20,0,SelectedTarget,0,"Scatters coins. Money is earned after the battle.",FALSE
+7,Fire Punch,FIRE,PHYSICAL,75,100,15,0,SelectedTarget,10,"A fiery punch. May cause a burn.",TRUE
+8,Ice Punch,ICE,PHYSICAL,75,100,15,0,SelectedTarget,10,"An icy punch. May cause freezing.",TRUE
+9,Thunder Punch,ELECTRIC,PHYSICAL,75,100,15,0,SelectedTarget,10,"An electrified punch. May paralyze.",TRUE
+10,Scratch,NORMAL,PHYSICAL,40,100,35,0,SelectedTarget,0,"Hard, pointed, and sharp claws rake the foe.",TRUE
+11,Vise Grip,NORMAL,PHYSICAL,55,100,30,0,SelectedTarget,0,"Grips the foe with large and powerful pincers.",TRUE
+12,Guillotine,NORMAL,PHYSICAL,0,30,5,0,SelectedTarget,100,"A powerful pincer attack that may cause fainting.",TRUE
+13,Razor Wind,NORMAL,SPECIAL,80,100,10,0,AllEnemies,0,"A 2-turn move that strikes the foe on the 2nd turn.",FALSE
+14,Swords Dance,NORMAL,STATUS,0,0,30,0,User,0,"A frenetic dance to uplift the fighting spirit.",FALSE
+15,Cut,NORMAL,PHYSICAL,50,95,30,0,SelectedTarget,0,"Cuts the foe with sharp scythes, claws, etc.",TRUE
+16,Gust,FLYING,PHYSICAL,40,100,35,0,SelectedTarget,0,"Hits Pokemon using Fly/Bounce/Sky Drop with double power.",FALSE
+17,Wing Attack,FLYING,PHYSICAL,60,100,35,0,SelectedTarget,0,"Strikes the foe with wings spread wide.",TRUE
+18,Whirlwind,NORMAL,STATUS,0,100,20,-6,SelectedTarget,0,"In battles, the opponent switches. In the wild, the Pokemon runs.",FALSE
+19,Fly,FLYING,PHYSICAL,90,95,15,0,SelectedTarget,0,"Flies up on the first turn, then strikes the next turn.",TRUE
+20,Bind,NORMAL,PHYSICAL,15,85,20,0,SelectedTarget,100,"Binds and squeezes the foe for 4-5 turns.",TRUE
+21,Slam,NORMAL,PHYSICAL,80,75,20,0,SelectedTarget,0,"Slams the foe with a long tail, vine, etc.",TRUE
+22,Vine Whip,GRASS,SPECIAL,35,100,15,0,SelectedTarget,0,"Strikes the foe with slender, whiplike vines.",TRUE
+23,Stomp,NORMAL,PHYSICAL,65,100,20,0,SelectedTarget,30,"May cause flinching.",TRUE
+24,Double Kick,FIGHTING,PHYSICAL,30,100,30,0,SelectedTarget,0,"Hits twice in one turn.",TRUE
+25,Mega Kick,NORMAL,PHYSICAL,120,75,5,0,SelectedTarget,0,"A powerful kicking attack.",TRUE
+26,Jump Kick,FIGHTING,PHYSICAL,100,95,10,0,SelectedTarget,0,"If it misses, the user loses half their HP.",TRUE
+27,Rolling Kick,FIGHTING,PHYSICAL,60,85,15,0,SelectedTarget,30,"A fast kick that may cause flinching.",TRUE
+28,Sand Attack,GROUND,STATUS,0,100,15,0,SelectedTarget,100,"Lowers opponent's Accuracy.",FALSE
+29,Headbutt,NORMAL,PHYSICAL,70,100,15,0,SelectedTarget,30,"A ramming attack that may cause flinching.",TRUE
+30,Horn Attack,NORMAL,PHYSICAL,65,100,25,0,SelectedTarget,0,"Jabs the foe with pointed horns.",TRUE
+31,Fury Attack,NORMAL,PHYSICAL,15,85,20,0,SelectedTarget,0,"Hits 2-5 times in one turn.",TRUE
+32,Horn Drill,NORMAL,PHYSICAL,0,30,5,0,SelectedTarget,100,"A one-hit KO attack that uses a horn like a drill.",TRUE
+33,Tackle,NORMAL,PHYSICAL,35,95,35,0,SelectedTarget,0,"A full-body charge attack.",TRUE
+34,Body Slam,NORMAL,PHYSICAL,85,100,15,0,SelectedTarget,30,"May paralyze opponent.",TRUE
+35,Wrap,NORMAL,PHYSICAL,15,90,20,0,SelectedTarget,100,"Traps opponent, damaging them for 4-5 turns.",TRUE
+36,Take Down,NORMAL,PHYSICAL,90,85,20,0,SelectedTarget,0,"User receives recoil damage.",TRUE
+37,Thrash,NORMAL,PHYSICAL,120,100,10,0,SelectedTarget,100,"User attacks for 2-3 turns but then becomes confused.",TRUE
+38,Double-Edge,NORMAL,PHYSICAL,120,100,15,0,SelectedTarget,0,"User receives recoil damage.",TRUE
+39,Tail Whip,NORMAL,STATUS,0,100,30,0,AllEnemies,100,"Lowers opponent's Defense.",FALSE
+40,Poison Sting,POISON,PHYSICAL,15,100,35,0,SelectedTarget,30,"May poison the opponent.",FALSE
+41,Twineedle,BUG,PHYSICAL,25,100,20,0,SelectedTarget,20,"Hits twice in one turn. May poison opponent.",FALSE
+42,Pin Missile,BUG,PHYSICAL,25,95,20,0,SelectedTarget,0,"Hits 2-5 times in one turn.",FALSE
+43,Leer,NORMAL,STATUS,0,100,30,0,AllEnemies,100,"Lowers opponent's Defense.",FALSE
+44,Bite,DARK,PHYSICAL,60,100,25,0,SelectedTarget,30,"May cause flinching.",TRUE
+45,Growl,NORMAL,STATUS,0,100,40,0,AllEnemies,100,"Growls cutely to reduce the foe's ATTACK.",FALSE
+46,Roar,NORMAL,STATUS,0,100,20,-6,SelectedTarget,0,"In battles, the opponent switches. In the wild, the Pokemon runs.",FALSE
+47,Sing,NORMAL,STATUS,0,55,15,0,SelectedTarget,100,"Puts opponent to sleep.",FALSE
+48,Supersonic,NORMAL,STATUS,0,55,20,0,SelectedTarget,100,"Confuses opponent.",FALSE
+49,Sonic Boom,NORMAL,PHYSICAL,0,90,20,0,SelectedTarget,0,"Always inflicts 20 HP.",FALSE
+50,Disable,NORMAL,STATUS,0,100,20,0,SelectedTarget,100,"Opponent can't use its last attack for a few turns.",FALSE
+51,Acid,POISON,PHYSICAL,40,100,30,0,SelectedTarget,10,"May lower opponent's Special Defense.",FALSE
+52,Ember,FIRE,SPECIAL,40,100,25,0,SelectedTarget,10,"A weak fire attack that may inflict a burn.",FALSE
+53,Flamethrower,FIRE,SPECIAL,95,100,15,0,SelectedTarget,10,"A powerful fire attack that may inflict a burn.",FALSE
+54,Mist,ICE,STATUS,0,0,30,0,User,0,"User's stats cannot be changed for a period of time.",FALSE
+55,Water Gun,WATER,SPECIAL,40,100,25,0,SelectedTarget,0,"Squirts water to attack the foe.",FALSE
+56,Hydro Pump,WATER,SPECIAL,110,80,5,0,SelectedTarget,0,"A powerful water attack.",FALSE
+57,Surf,WATER,SPECIAL,95,100,15,0,AllEnemies,0,"Creates a huge wave, then crashes it down on the foe.",FALSE
+58,Ice Beam,ICE,SPECIAL,90,100,10,0,SelectedTarget,10,"May freeze opponent.",FALSE
+59,Blizzard,ICE,SPECIAL,110,70,5,0,AllEnemies,10,"May freeze opponent. Never misses in hail.",FALSE
+60,Psybeam,PSYCHIC,SPECIAL,65,100,20,0,SelectedTarget,10,"May confuse opponent.",FALSE
+61,Bubble Beam,WATER,SPECIAL,65,100,20,0,SelectedTarget,10,"May lower opponent's Speed.",FALSE
+62,Aurora Beam,ICE,SPECIAL,65,100,20,0,SelectedTarget,10,"May lower opponent's Attack.",FALSE
+63,Hyper Beam,NORMAL,PHYSICAL,150,90,5,0,SelectedTarget,0,"User must recharge next turn.",FALSE
+64,Peck,FLYING,PHYSICAL,35,100,35,0,SelectedTarget,0,"Jabs the foe with a beak, etc.",TRUE
+65,Drill Peck,FLYING,PHYSICAL,80,100,20,0,SelectedTarget,0,"A corkscrewing attack with the beak.",TRUE
+66,Submission,FIGHTING,PHYSICAL,80,80,20,0,SelectedTarget,0,"User receives recoil damage.",TRUE
+67,Low Kick,FIGHTING,PHYSICAL,0,100,20,0,SelectedTarget,0,"The heavier the opponent, the stronger the attack.",TRUE
+68,Counter,FIGHTING,PHYSICAL,0,100,20,-5,SelectedTarget,0,"When hit by a Physical Attack, user strikes back with 2x power.",TRUE
+69,Seismic Toss,FIGHTING,PHYSICAL,0,100,20,0,SelectedTarget,0,"Inflicts damage equal to user's level.",TRUE
+70,Strength,NORMAL,PHYSICAL,80,100,15,0,SelectedTarget,0,"A powerful physical attack.",TRUE
+71,Absorb,GRASS,SPECIAL,20,100,25,0,SelectedTarget,0,"User recovers half the HP inflicted on opponent.",FALSE
+72,Mega Drain,GRASS,SPECIAL,40,100,15,0,SelectedTarget,0,"User recovers half the HP inflicted on opponent.",FALSE
+73,Leech Seed,GRASS,STATUS,0,90,10,0,SelectedTarget,100,"Plants a seed on the foe to steal HP on every turn.",FALSE
+74,Growth,NORMAL,STATUS,0,0,40,0,User,0,"Forces the body to grow and heightens SP. ATK.",FALSE
+75,Razor Leaf,GRASS,SPECIAL,55,95,25,0,SelectedTarget,0,"High critical hit ratio.",FALSE
+76,Solar Beam,GRASS,SPECIAL,120,100,10,0,SelectedTarget,0,"Absorbs light in one turn, then attacks next turn. No charge in sun.",FALSE
+77,Poison Powder,POISON,STATUS,0,75,35,0,SelectedTarget,100,"Poisons opponent.",FALSE
+78,Stun Spore,GRASS,STATUS,0,75,30,0,SelectedTarget,100,"Paralyzes opponent.",FALSE
+79,Sleep Powder,GRASS,STATUS,0,75,15,0,SelectedTarget,100,"Puts opponent to sleep.",FALSE
+80,Petal Dance,GRASS,SPECIAL,120,100,10,0,SelectedTarget,100,"User attacks for 2-3 turns but then becomes confused.",TRUE
+81,String Shot,BUG,STATUS,0,95,40,0,AllEnemies,100,"Sharply lowers opponent's Speed.",FALSE
+82,Dragon Rage,DRAGON,SPECIAL,0,100,10,0,SelectedTarget,0,"Always inflicts 40 HP.",FALSE
+83,Fire Spin,FIRE,SPECIAL,35,85,15,0,SelectedTarget,100,"Traps opponent, damaging them for 4-5 turns.",FALSE
+84,Thunder Shock,ELECTRIC,SPECIAL,40,100,30,0,SelectedTarget,10,"May paralyze opponent.",FALSE
+85,Thunderbolt,ELECTRIC,SPECIAL,95,100,15,0,SelectedTarget,10,"A strong electrical attack that may paralyze the foe.",FALSE
+86,Thunder Wave,ELECTRIC,STATUS,0,100,20,0,SelectedTarget,100,"Paralyzes opponent.",FALSE
+87,Thunder,ELECTRIC,SPECIAL,110,70,10,0,SelectedTarget,30,"May paralyze opponent. Never misses in rain.",FALSE
+88,Rock Throw,ROCK,PHYSICAL,50,90,15,0,SelectedTarget,0,"Throws small rocks at the foe.",FALSE
+89,Earthquake,GROUND,PHYSICAL,100,100,10,0,AllEnemies,0,"A powerful quake, but has no effect on flying foes.",FALSE
+90,Fissure,GROUND,PHYSICAL,0,30,5,0,SelectedTarget,100,"One-Hit-KO, if it hits.",FALSE
+91,Dig,GROUND,PHYSICAL,80,100,10,0,SelectedTarget,0,"Digs underground on first turn, attacks on second.",TRUE
+92,Toxic,POISON,STATUS,0,85,10,0,SelectedTarget,100,"Poisons the foe with an intensifying toxin.",FALSE
+93,Confusion,PSYCHIC,SPECIAL,50,100,25,0,SelectedTarget,10,"May confuse opponent.",FALSE
+94,Psychic,PSYCHIC,SPECIAL,90,100,10,0,SelectedTarget,10,"May lower opponent's Special Defense.",FALSE
+95,Hypnosis,PSYCHIC,STATUS,0,60,20,0,SelectedTarget,100,"Puts opponent to sleep.",FALSE
+96,Meditate,PSYCHIC,STATUS,0,0,40,0,User,0,"Raises user's Attack.",FALSE
+97,Agility,PSYCHIC,STATUS,0,0,30,0,User,0,"Sharply raises user's Speed.",FALSE
+98,Quick Attack,NORMAL,PHYSICAL,40,100,30,1,SelectedTarget,0,"An extremely fast attack that always strikes first.",TRUE
+99,Rage,NORMAL,PHYSICAL,20,100,20,0,SelectedTarget,0,"Raises user's Attack when hit.",TRUE
+100,Teleport,PSYCHIC,STATUS,0,0,20,-6,User,0,"Allows user to flee wild battles.",FALSE
+101,Night Shade,GHOST,PHYSICAL,0,100,15,0,SelectedTarget,0,"Inflicts damage equal to user's level.",FALSE
+102,Mimic,NORMAL,STATUS,0,100,10,0,SelectedTarget,0,"Copies the opponent's last move.",FALSE
+103,Screech,NORMAL,STATUS,0,85,40,0,SelectedTarget,100,"Sharply lowers opponent's Defense.",FALSE
+104,Double Team,NORMAL,STATUS,0,0,15,0,User,0,"Raises user's Evasiveness.",FALSE
+105,Recover,NORMAL,STATUS,0,0,10,0,User,0,"User recovers half its max HP.",FALSE
+106,Harden,NORMAL,STATUS,0,0,30,0,User,0,"Raises user's Defense.",FALSE
+107,Minimize,NORMAL,STATUS,0,0,10,0,User,0,"Sharply raises user's Evasiveness.",FALSE
+108,Smokescreen,NORMAL,STATUS,0,100,20,0,SelectedTarget,100,"Lowers opponent's Accuracy.",FALSE
+109,Confuse Ray,GHOST,STATUS,0,100,10,0,SelectedTarget,100,"Confuses opponent.",FALSE
+110,Withdraw,WATER,STATUS,0,0,40,0,User,0,"Raises user's Defense.",FALSE
+111,Defense Curl,NORMAL,STATUS,0,0,40,0,User,0,"Raises user's Defense.",FALSE
+112,Barrier,PSYCHIC,STATUS,0,0,20,0,User,0,"Sharply raises user's Defense.",FALSE
+113,Light Screen,PSYCHIC,STATUS,0,0,30,0,User,0,"Halves damage from Special attacks for 5 turns.",FALSE
+114,Haze,ICE,STATUS,0,0,30,0,All,0,"Resets all stat changes.",FALSE
+115,Reflect,PSYCHIC,STATUS,0,0,20,0,User,0,"Halves damage from Physical attacks for 5 turns.",FALSE
+116,Focus Energy,NORMAL,STATUS,0,0,30,0,User,0,"Increases critical hit ratio.",FALSE
+117,Bide,NORMAL,PHYSICAL,0,100,10,0,SelectedTarget,0,"User takes damage for two turns then strikes back double.",TRUE
+118,Metronome,NORMAL,STATUS,0,0,10,0,SelectedTarget,0,"User performs almost any move in the game at random.",FALSE
+119,Mirror Move,FLYING,STATUS,0,0,20,0,SelectedTarget,0,"User performs the opponent's last move.",FALSE
+120,Self-Destruct,NORMAL,PHYSICAL,200,100,5,0,AllEnemies,0,"User faints.",FALSE
+121,Egg Bomb,NORMAL,PHYSICAL,100,75,10,0,SelectedTarget,0,"Throws an egg at the foe.",FALSE
+122,Lick,GHOST,PHYSICAL,30,100,30,0,SelectedTarget,30,"May paralyze opponent.",TRUE
+123,Smog,POISON,PHYSICAL,30,70,20,0,SelectedTarget,40,"May poison opponent.",FALSE
+124,Sludge,POISON,PHYSICAL,65,100,20,0,SelectedTarget,30,"May poison opponent.",FALSE
+125,Bone Club,GROUND,PHYSICAL,65,85,20,0,SelectedTarget,10,"May cause flinching.",FALSE
+126,Fire Blast,FIRE,SPECIAL,110,85,5,0,SelectedTarget,10,"May burn opponent.",FALSE
+127,Waterfall,WATER,SPECIAL,80,100,15,0,SelectedTarget,20,"May cause flinching.",TRUE
+128,Clamp,WATER,PHYSICAL,35,85,15,0,SelectedTarget,100,"Traps opponent, damaging them for 4-5 turns.",TRUE
+129,Swift,NORMAL,PHYSICAL,60,0,20,0,AllEnemies,0,"Ignores Accuracy and Evasiveness.",FALSE
+130,Skull Bash,NORMAL,PHYSICAL,130,100,10,0,SelectedTarget,0,"Raises Defense on first turn, attacks on second.",TRUE
+131,Spike Cannon,NORMAL,PHYSICAL,20,100,15,0,SelectedTarget,0,"Hits 2-5 times in one turn.",FALSE
+132,Constrict,NORMAL,PHYSICAL,10,100,35,0,SelectedTarget,10,"May lower opponent's Speed by one stage.",TRUE
+133,Amnesia,PSYCHIC,STATUS,0,0,20,0,User,0,"Sharply raises user's Special Defense.",FALSE
+134,Kinesis,PSYCHIC,STATUS,0,80,15,0,SelectedTarget,100,"Lowers opponent's Accuracy.",FALSE
+135,Soft-Boiled,NORMAL,STATUS,0,0,10,0,User,0,"User recovers half its max HP.",FALSE
+136,High Jump Kick,FIGHTING,PHYSICAL,130,90,10,0,SelectedTarget,0,"If it misses, the user loses half their HP.",TRUE
+137,Glare,NORMAL,STATUS,0,100,30,0,SelectedTarget,100,"Paralyzes opponent.",FALSE
+138,Dream Eater,PSYCHIC,SPECIAL,100,100,15,0,SelectedTarget,100,"User recovers half the HP inflicted on a sleeping opponent.",FALSE
+139,Poison Gas,POISON,STATUS,0,90,40,0,SelectedTarget,100,"Poisons opponent.",FALSE
+140,Barrage,NORMAL,PHYSICAL,15,85,20,0,SelectedTarget,0,"Hits 2-5 times in one turn.",FALSE
+141,Leech Life,BUG,PHYSICAL,80,100,10,0,SelectedTarget,100,"User recovers half the HP inflicted on opponent.",TRUE
+142,Lovely Kiss,NORMAL,STATUS,0,100,10,0,SelectedTarget,100,"Puts opponent to sleep.",FALSE
+143,Sky Attack,FLYING,PHYSICAL,140,90,5,0,SelectedTarget,30,"Charges on first turn, attacks on second. May cause flinching. High critical hit ratio.",FALSE
+144,Transform,NORMAL,STATUS,0,0,10,0,SelectedTarget,0,"User takes on the form and attacks of the opponent.",FALSE
+145,Bubble,WATER,SPECIAL,40,100,30,0,AllEnemies,10,"May lower opponent's Speed.",FALSE
+146,Dizzy Punch,NORMAL,PHYSICAL,70,100,10,0,SelectedTarget,20,"May confuse opponent.",TRUE
+147,Spore,GRASS,STATUS,0,100,15,0,SelectedTarget,100,"Puts opponent to sleep.",FALSE
+148,Flash,NORMAL,STATUS,0,100,20,0,SelectedTarget,100,"Lowers opponent's Accuracy.",FALSE
+149,Psywave,PSYCHIC,SPECIAL,0,100,15,0,SelectedTarget,0,"Inflicts damage 50-150% of user's level.",FALSE
+150,Splash,NORMAL,STATUS,0,0,40,0,User,0,"Doesn't do ANYTHING.",FALSE
+151,Acid Armor,POISON,STATUS,0,0,20,0,User,0,"Sharply raises user's Defense.",FALSE
+152,Crabhammer,WATER,PHYSICAL,100,90,10,0,SelectedTarget,0,"High critical hit ratio.",TRUE
+153,Explosion,NORMAL,PHYSICAL,250,100,5,0,AllEnemies,0,"User faints.",FALSE
+154,Fury Swipes,NORMAL,PHYSICAL,18,80,15,0,SelectedTarget,0,"Hits 2-5 times in one turn.",TRUE
+155,Bonemerang,GROUND,PHYSICAL,50,90,10,0,SelectedTarget,0,"Hits twice in one turn.",FALSE
+156,Rest,PSYCHIC,STATUS,0,0,10,0,User,0,"User sleeps for 2 turns, but user is fully healed.",FALSE
+157,Rock Slide,ROCK,PHYSICAL,75,90,10,0,AllEnemies,30,"May cause flinching.",FALSE
+158,Hyper Fang,NORMAL,PHYSICAL,80,90,15,0,SelectedTarget,10,"May cause flinching.",TRUE
+159,Sharpen,NORMAL,STATUS,0,0,30,0,User,0,"Raises user's Attack.",FALSE
+160,Conversion,NORMAL,STATUS,0,0,30,0,User,0,"Changes user's type to that of its first move.",FALSE
+161,Tri Attack,NORMAL,PHYSICAL,80,100,10,0,SelectedTarget,20,"May paralyze, burn or freeze opponent.",FALSE
+162,Super Fang,NORMAL,PHYSICAL,0,90,10,0,SelectedTarget,0,"Always takes off half of the opponent's HP.",TRUE
+163,Slash,NORMAL,PHYSICAL,70,100,20,0,SelectedTarget,0,"High critical hit ratio.",TRUE
+164,Substitute,NORMAL,STATUS,0,0,10,0,User,0,"Uses HP to creates a decoy that takes hits.",FALSE
+165,Struggle,NORMAL,PHYSICAL,50,100,1,0,SelectedTarget,0,"An attack that is used only if there is no PP. It also hurts the user.",TRUE
+166,Sketch,NORMAL,STATUS,0,0,1,0,SelectedTarget,0,"Copies the foe's move permanently.",FALSE
+167,Triple Kick,FIGHTING,PHYSICAL,10,90,10,0,SelectedTarget,0,"Kicks the foe 3 times in a row with rising power.",TRUE
+168,Thief,DARK,PHYSICAL,60,100,25,0,SelectedTarget,0,"An attack that may steal the foe's held item.",TRUE
+169,Spider Web,BUG,STATUS,0,0,10,0,SelectedTarget,0,"Ensnares the foe to stop it from fleeing or switching.",FALSE
+170,Mind Reader,NORMAL,STATUS,0,0,5,0,SelectedTarget,0,"Senses the foe's action to ensure the next move hits.",FALSE
+171,Nightmare,GHOST,STATUS,0,100,15,0,SelectedTarget,100,"Inflicts 1/4 damage on a sleeping foe every turn.",FALSE
+172,Flame Wheel,FIRE,PHYSICAL,60,100,25,0,SelectedTarget,10,"May cause a burn.",TRUE
+173,Snore,NORMAL,SPECIAL,50,100,15,0,SelectedTarget,30,"An attack that can be used only while asleep.",FALSE
+174,Curse,GHOST,STATUS,0,0,10,0,SelectedTarget,0,"A move that functions differently for Ghosts.",FALSE
+175,Flail,NORMAL,PHYSICAL,0,100,15,0,SelectedTarget,0,"More powerful when the user's HP is low.",TRUE
+176,Conversion 2,NORMAL,STATUS,0,0,30,0,User,0,"Changes the user's type to resist the foe's last move.",FALSE
+177,Aeroblast,FLYING,SPECIAL,100,95,5,0,SelectedTarget,0,"A vortex of air is shot at the foe. High critical-hit ratio.",FALSE
+178,Cotton Spore,GRASS,STATUS,0,100,40,0,AllEnemies,100,"Spores cling to the foe, sharply reducing Speed.",FALSE
+179,Reversal,FIGHTING,PHYSICAL,0,100,15,0,SelectedTarget,0,"Inflicts more damage when the user's HP is down.",TRUE
+180,Spite,GHOST,STATUS,0,100,10,0,SelectedTarget,0,"Cuts the PP of the foe's last move to 0 if the user faints.",FALSE
+181,Powder Snow,ICE,SPECIAL,40,100,40,0,AllEnemies,10,"Blasts the foe with a snowy gust. May cause freezing.",FALSE
+182,Protect,NORMAL,STATUS,0,0,10,3,User,0,"Evades attack, but may fail if used in succession.",FALSE
+183,Mach Punch,FIGHTING,PHYSICAL,40,100,30,1,SelectedTarget,0,"A punch thrown at blinding speed. Always strikes first.",TRUE
+184,Scary Face,NORMAL,STATUS,0,100,10,0,SelectedTarget,100,"Sharply lowers opponent's Speed.",FALSE
+185,Feint Attack,DARK,PHYSICAL,60,0,20,0,SelectedTarget,0,"An attack that never misses.",TRUE
+186,Sweet Kiss,FAIRY,STATUS,0,75,10,0,SelectedTarget,100,"Demands a kiss with a cute look. May cause confusion.",FALSE
+187,Belly Drum,NORMAL,STATUS,0,0,10,0,User,0,"Maximizes Attack while losing half of max HP.",FALSE
+188,Sludge Bomb,POISON,SPECIAL,90,100,10,0,SelectedTarget,30,"Sludge is hurled to inflict damage. May also poison.",FALSE
+189,Mud-Slap,GROUND,SPECIAL,20,100,10,0,SelectedTarget,100,"Hurls mud in the foe's face to reduce its Accuracy.",FALSE
+190,Octazooka,WATER,SPECIAL,65,85,10,0,SelectedTarget,50,"Fires a lump of ink to damage and lower Accuracy.",FALSE
+191,Spikes,GROUND,STATUS,0,0,20,0,AllEnemies,0,"Sets spikes that hurt a foe switching in.",FALSE
+192,Zap Cannon,ELECTRIC,SPECIAL,120,50,5,0,SelectedTarget,100,"A powerful electric blast that always paralyzes if it hits.",FALSE
+193,Foresight,NORMAL,STATUS,0,100,40,0,SelectedTarget,0,"Negates the foe's Evasiveness.",FALSE
+194,Destiny Bond,GHOST,STATUS,0,0,5,0,User,0,"If the user faints, the foe is also made to faint.",FALSE
+195,Perish Song,NORMAL,STATUS,0,0,5,0,All,0,"Any Pokemon hearing this song faints in 3 turns.",FALSE
+196,Icy Wind,ICE,SPECIAL,55,95,15,0,AllEnemies,100,"A chilling attack that lowers the foe's Speed.",FALSE
+197,Detect,FIGHTING,STATUS,0,0,5,3,User,0,"Evades attack, but may fail if used in succession.",FALSE
+198,Bone Rush,GROUND,PHYSICAL,25,90,10,0,SelectedTarget,0,"Strikes the foe with a bone in hand 2 to 5 times.",FALSE
+199,Lock-On,NORMAL,STATUS,0,100,5,0,SelectedTarget,0,"Ensures the next attack will hit the targeted foe.",FALSE
+200,Outrage,DRAGON,PHYSICAL,120,100,10,0,SelectedTarget,100,"The user thrashes about for 2 to 3 turns, then becomes confused.",TRUE
+201,Sandstorm,ROCK,STATUS,0,0,10,0,All,0,"Causes a sandstorm that rages for 5 turns.",FALSE
+202,Giga Drain,GRASS,SPECIAL,60,100,10,0,SelectedTarget,100,"An attack that steals half the damage inflicted.",FALSE
+203,Endure,NORMAL,STATUS,0,0,10,4,User,0,"Endures any attack, leaving 1 HP.",FALSE
+204,Charm,FAIRY,STATUS,0,100,20,0,SelectedTarget,100,"Charms the foe and sharply reduces its Attack.",FALSE
+205,Rollout,ROCK,PHYSICAL,30,90,20,0,SelectedTarget,0,"Attacks for 5 turns, growing more powerful.",TRUE
+206,False Swipe,NORMAL,PHYSICAL,40,100,40,0,SelectedTarget,0,"An attack that leaves the foe with at least 1 HP.",TRUE
+207,Swagger,NORMAL,STATUS,0,85,15,0,SelectedTarget,100,"Confuses the foe, but sharply raises its Attack.",FALSE
+208,Milk Drink,NORMAL,STATUS,0,0,10,0,User,0,"Recovers up to half the user's maximum HP.",FALSE
+209,Spark,ELECTRIC,PHYSICAL,65,100,20,0,SelectedTarget,30,"An electrically charged tackle that may paralyze the foe.",TRUE
+210,Fury Cutter,BUG,PHYSICAL,40,95,20,0,SelectedTarget,0,"An attack that grows stronger on each successive hit.",TRUE
+211,Steel Wing,STEEL,PHYSICAL,70,90,25,0,SelectedTarget,10,"Strikes the foe with hard wings. May raise Defense.",TRUE
+212,Mean Look,NORMAL,STATUS,0,100,5,0,SelectedTarget,0,"Prevents the foe from fleeing.",FALSE
+213,Attract,FAIRY,STATUS,0,100,15,0,SelectedTarget,100,"Makes the opposite gender less likely to attack.",FALSE
+214,Sleep Talk,NORMAL,SPECIAL,50,100,10,0,SelectedTarget,0,"Uses an available move randomly while asleep.",FALSE
+215,Heal Bell,NORMAL,STATUS,0,0,5,0,All,0,"Chimes soothingly to heal all status conditions.",FALSE
+216,Return,NORMAL,PHYSICAL,0,100,20,0,SelectedTarget,0,"An attack that increases in power with friendship.",TRUE
+217,Present,NORMAL,PHYSICAL,0,90,15,0,SelectedTarget,0,"A bomb that may restore HP or inflict damage.",FALSE
+218,Frustration,NORMAL,PHYSICAL,0,100,20,0,SelectedTarget,0,"An attack that is stronger if the Trainer is disliked.",TRUE
+219,Safeguard,NORMAL,STATUS,0,0,25,0,User,0,"Protects the user's party from status conditions.",FALSE
+220,Pain Split,NORMAL,STATUS,0,0,20,0,SelectedTarget,0,"Adds user and foe's HP, then divides them equally.",FALSE
+221,Sacred Fire,FIRE,PHYSICAL,100,95,5,0,SelectedTarget,50,"A mystical fire attack that may inflict a burn.",FALSE
+222,Magnitude,GROUND,PHYSICAL,0,100,30,0,AllEnemies,0,"A ground-shaking attack. Power varies.",FALSE
+223,Dynamic Punch,FIGHTING,PHYSICAL,100,50,5,0,SelectedTarget,100,"A punch that always confuses the foe if it hits.",TRUE
+224,Megahorn,BUG,PHYSICAL,120,85,10,0,SelectedTarget,0,"A brutal ramming attack using a tough horn.",TRUE
+225,Dragon Breath,DRAGON,SPECIAL,60,100,20,0,SelectedTarget,30,"Strikes the foe with an incredible blast of breath.",FALSE
+226,Baton Pass,NORMAL,STATUS,0,0,40,0,User,0,"Switches out the user while keeping effects in play.",FALSE
+227,Encore,NORMAL,STATUS,0,100,5,0,SelectedTarget,0,"Forces the foe to repeat its last move for 2-5 turns.",FALSE
+228,Pursuit,DARK,PHYSICAL,40,100,20,0,SelectedTarget,0,"Double power if the opponent is switching out.",TRUE
+229,Rapid Spin,NORMAL,PHYSICAL,50,100,40,0,SelectedTarget,100,"Raises user's Speed and removes entry hazards and trap move effects.",TRUE
+230,Sweet Scent,NORMAL,STATUS,0,100,20,0,AllEnemies,100,"Lowers opponent's Evasiveness.",FALSE
+231,Iron Tail,STEEL,PHYSICAL,100,75,15,0,SelectedTarget,30,"Attacks with a hard tail. May lower Defense.",TRUE
+232,Metal Claw,STEEL,PHYSICAL,50,95,35,0,SelectedTarget,10,"May raise user's Attack.",TRUE
+233,Vital Throw,FIGHTING,PHYSICAL,70,0,10,-1,SelectedTarget,0,"The user attacks last. In return, this throw move never misses.",TRUE
+234,Morning Sun,NORMAL,STATUS,0,0,5,0,User,0,"Restores HP. Amount varies with the weather.",FALSE
+235,Synthesis,GRASS,STATUS,0,0,5,0,User,0,"User recovers HP. Amount varies with the weather.",FALSE
+236,Moonlight,FAIRY,STATUS,0,0,5,0,User,0,"Restores HP. Amount varies with the weather.",FALSE
+237,Hidden Power,NORMAL,SPECIAL,60,100,15,0,SelectedTarget,0,"Its type varies depending on the user's IVs.",FALSE
+238,Cross Chop,FIGHTING,PHYSICAL,100,80,5,0,SelectedTarget,0,"High critical-hit ratio.",TRUE
+239,Twister,DRAGON,SPECIAL,40,100,20,0,AllEnemies,20,"Whips up a vicious twister to tear at the foe.",FALSE
+240,Rain Dance,WATER,STATUS,0,0,5,0,All,0,"Makes it rain for 5 turns.",FALSE
+241,Sunny Day,FIRE,STATUS,0,0,5,0,All,0,"Makes the sun harsh for 5 turns.",FALSE
+242,Crunch,DARK,PHYSICAL,80,100,15,0,SelectedTarget,20,"Crunches with sharp fangs. May lower Defense.",TRUE
+243,Psych Up,NORMAL,STATUS,0,0,10,0,SelectedTarget,0,"Copies the foe's stat changes.",FALSE
+244,Shadow Ball,GHOST,PHYSICAL,80,100,15,0,SelectedTarget,20,"Hurls a black blob that may lower the foe's SP. DEF.",FALSE
+245,Extreme Speed,NORMAL,PHYSICAL,80,100,5,2,SelectedTarget,0,"A blindingly fast charge. Always strikes first.",TRUE
+246,Ancient Power,ROCK,SPECIAL,60,100,5,0,SelectedTarget,10,"An attack that may raise all stats.",FALSE
+247,Shadow Ball,GHOST,SPECIAL,80,100,15,0,SelectedTarget,20,"Hurls a black blob that may lower the foe's SP. DEF.",FALSE
+248,Future Sight,PSYCHIC,SPECIAL,120,100,10,0,SelectedTarget,0,"Two turns after this move is used, a hunk of psychic energy attacks the target.",FALSE
+249,Rock Smash,FIGHTING,PHYSICAL,40,100,15,0,SelectedTarget,50,"A rock-crushing attack that may lower Defense.",TRUE
+250,Whirlpool,WATER,SPECIAL,35,85,15,0,SelectedTarget,100,"Traps and hurts the foe for 4-5 turns.",FALSE
+251,Beat Up,DARK,PHYSICAL,0,100,10,0,SelectedTarget,0,"All healthy party Pokemon join in the attack.",FALSE
+252,Fake Out,NORMAL,PHYSICAL,40,100,10,3,SelectedTarget,100,"Strikes first and causes flinching. Works only on the first turn.",TRUE
+253,Uproar,NORMAL,SPECIAL,90,100,10,0,AllEnemies,0,"Attacks in an uproar for 3 turns. Prevents sleep.",FALSE
+254,Stockpile,NORMAL,STATUS,0,0,20,0,User,0,"Charges up power for up to 3 turns.",FALSE
+255,Spit Up,NORMAL,SPECIAL,0,100,10,0,SelectedTarget,0,"Releases stockpiled power.",FALSE
+256,Swallow,NORMAL,STATUS,0,0,10,0,User,0,"Absorbs stockpiled power to restore HP.",FALSE
+257,Heat Wave,FIRE,SPECIAL,95,90,10,0,AllEnemies,10,"Draws hot breath on the foe. May cause a burn.",FALSE
+258,Hail,ICE,STATUS,0,0,10,0,All,0,"Summons a hailstorm that strikes every turn.",FALSE
+259,Torment,DARK,STATUS,0,100,15,0,SelectedTarget,0,"Torments the foe and prevents successive use of a move.",FALSE
+260,Flatter,DARK,STATUS,0,100,15,0,SelectedTarget,100,"Confuses the foe, but raises its Sp. Atk.",FALSE
+261,Will-O-Wisp,FIRE,STATUS,0,85,15,0,SelectedTarget,100,"Inflicts a burn on the target.",FALSE
+262,Imprison,PSYCHIC,STATUS,0,0,10,0,User,0,"Prevents foes from using moves known by the user.",FALSE
+263,Facade,NORMAL,PHYSICAL,70,100,20,0,SelectedTarget,0,"Power doubles if the user is burned, paralyzed, or poisoned.",TRUE
+264,Focus Punch,FIGHTING,PHYSICAL,150,100,20,-3,SelectedTarget,0,"A powerful loyalty attack. The user flinches if hit.",TRUE
+265,Smelling Salts,NORMAL,PHYSICAL,70,100,10,0,SelectedTarget,0,"Powerful against paralyzed foes, but also cures them.",TRUE
+266,Follow Me,NORMAL,STATUS,0,0,20,2,Self,0,"Draws attention to make foes attack the user.",FALSE
+267,Nature Power,NORMAL,STATUS,0,0,20,0,SelectedTarget,0,"An attack that changes type depending on the location.",FALSE
+268,Charge,ELECTRIC,STATUS,0,0,20,0,User,0,"Raises Sp. Def and boosts the next Electric move.",FALSE
+269,Taunt,DARK,STATUS,0,100,20,0,SelectedTarget,0,"Forces the foe to only use attacking moves.",FALSE
+270,Helping Hand,NORMAL,STATUS,0,0,20,5,SelectedTarget,0,"Boosts the power of an ally's attack.",FALSE
+271,Flatter,DARK,STATUS,0,100,15,0,SelectedTarget,100,"Confuses the foe, but raises its Sp. Atk.",FALSE
+272,Role Play,PSYCHIC,STATUS,0,0,10,0,SelectedTarget,0,"Mimics the target and copies its special Ability.",FALSE
+273,Wish,NORMAL,STATUS,0,0,10,0,User,0,"A wish that restores HP. It takes time to come true.",FALSE
+274,Assist,NORMAL,STATUS,0,0,20,0,User,0,"Attacks randomly with one of the partner's moves.",FALSE
+275,Ingrain,GRASS,STATUS,0,0,20,0,User,0,"Lays roots that restore HP every turn. Cannot switch out.",FALSE
+276,Superpower,FIGHTING,PHYSICAL,120,100,5,0,SelectedTarget,0,"A powerful attack that lowers Attack and Defense.",TRUE
+277,Magic Coat,PSYCHIC,STATUS,0,0,15,4,User,0,"Reflects special effects back to the attacker.",FALSE
+278,Recycle,NORMAL,STATUS,0,0,10,0,User,0,"Recycles a held item that has been used in battle.",FALSE
+279,Revenge,FIGHTING,PHYSICAL,60,100,10,-4,SelectedTarget,0,"An attack move that inflicts double damage if injured.",TRUE
+280,Brick Break,FIGHTING,PHYSICAL,75,100,15,0,SelectedTarget,0,"Destroys barriers such as Reflect and causes damage.",TRUE
+281,Yawn,NORMAL,STATUS,0,100,10,0,SelectedTarget,0,"Lulls the foe into yawning, then sleeping next turn.",FALSE
+282,Knock Off,DARK,PHYSICAL,65,100,20,0,SelectedTarget,0,"Knocks down the foe's held item to prevent its use.",TRUE
+283,Endeavor,NORMAL,PHYSICAL,0,100,5,0,SelectedTarget,0,"Reduces opponent's HP to same as user's.",TRUE
+284,Eruption,FIRE,SPECIAL,150,100,5,0,AllEnemies,0,"The higher the user's HP, the more damage caused.",FALSE
+285,Skill Swap,PSYCHIC,STATUS,0,0,10,0,SelectedTarget,0,"The user employs its psychic power to swap Abilities with the target.",FALSE
+286,Imprison,PSYCHIC,STATUS,0,0,10,0,User,0,"Prevents foes from using moves known by the user.",FALSE
+287,Refresh,NORMAL,STATUS,0,0,20,0,User,0,"Heals poisoning, paralysis, or a burn.",FALSE
+288,Grudge,GHOST,STATUS,0,100,5,0,SelectedTarget,0,"If knocked out, deletes the PP of the move that caused it.",FALSE
+289,Snatch,DARK,STATUS,0,0,10,4,User,0,"Steals the effects of the move the target uses next.",FALSE
+290,Secret Power,NORMAL,PHYSICAL,70,100,20,0,SelectedTarget,30,"An attack with effects that vary by location.",FALSE
+291,Dive,WATER,PHYSICAL,80,100,10,0,SelectedTarget,0,"Dives underwater the first turn, then strikes next turn.",TRUE
+292,Arm Thrust,FIGHTING,PHYSICAL,15,100,20,0,SelectedTarget,0,"A flurry of open-palmed arm thrusts that hit 2-5 times.",TRUE
+293,Camouflage,NORMAL,STATUS,0,0,20,0,User,0,"Alters the user's type depending on the location.",FALSE
+294,Tail Glow,BUG,STATUS,0,0,20,0,User,0,"Flashes a light that sharply raises Sp. Atk.",FALSE
+295,Luster Purge,PSYCHIC,SPECIAL,70,100,5,0,SelectedTarget,50,"Lets loose a burst of light. May lower Sp. Def.",FALSE
+296,Mist Ball,PSYCHIC,SPECIAL,70,100,5,0,SelectedTarget,50,"A flurry of down. May lower Sp. Atk.",FALSE
+297,Feather Dance,FLYING,STATUS,0,100,15,0,SelectedTarget,100,"Sharply lowers opponent's Attack.",FALSE
+298,Teeter Dance,NORMAL,STATUS,0,100,20,0,AllEnemies,100,"Confuses all Pokemon on the scene.",FALSE
+299,Blaze Kick,FIRE,PHYSICAL,85,90,10,0,SelectedTarget,10,"A kick with a high critical-hit ratio. May cause a burn.",TRUE
+300,Mud Sport,GROUND,STATUS,0,0,15,0,All,0,"Covers the user in mud to weaken Electric-type moves.",FALSE
+301,Ice Ball,ICE,PHYSICAL,30,90,20,0,SelectedTarget,0,"A 5-turn attack that gains power on successive hits.",TRUE
+302,Needle Arm,GRASS,PHYSICAL,60,100,15,0,SelectedTarget,30,"A forcefully swung, thorny arm. May cause flinching.",TRUE
+303,Slack Off,NORMAL,STATUS,0,0,10,0,User,0,"Slacks off and restores half the maximum HP.",FALSE
+304,Hyper Voice,NORMAL,SPECIAL,90,100,10,0,AllEnemies,0,"A loud attack that uses sound waves.",FALSE
+305,Poison Fang,POISON,PHYSICAL,50,100,15,0,SelectedTarget,50,"May badly poison the foe.",TRUE
+306,Crush Claw,NORMAL,PHYSICAL,75,95,10,0,SelectedTarget,50,"Tears at the foe with sharp claws. May lower Defense.",TRUE
+307,Blast Burn,FIRE,SPECIAL,150,90,5,0,SelectedTarget,0,"Powerful, but leaves the user immobile the next turn.",FALSE
+308,Hydro Cannon,WATER,SPECIAL,150,90,5,0,SelectedTarget,0,"Powerful, but leaves the user immobile the next turn.",FALSE
+309,Meteor Mash,STEEL,PHYSICAL,90,90,10,0,SelectedTarget,20,"May raise the user's Attack.",TRUE
+310,Astonish,GHOST,PHYSICAL,30,100,15,0,SelectedTarget,30,"May cause flinching.",TRUE
+311,Weather Ball,NORMAL,SPECIAL,50,100,10,0,SelectedTarget,0,"The move's type and power change with the weather.",FALSE
+312,Aromatherapy,GRASS,STATUS,0,0,5,0,All,0,"Cures party's status conditions.",FALSE
+313,Fake Tears,DARK,STATUS,0,100,20,0,SelectedTarget,0,"Feigns crying to sharply lower the foe's Sp. Def.",FALSE
+314,Air Cutter,FLYING,SPECIAL,60,95,25,0,AllEnemies,0,"High critical-hit ratio.",FALSE
+315,Overheat,FIRE,SPECIAL,140,90,5,0,SelectedTarget,100,"Allows a full-power attack, but sharply lowers SP. ATK.",FALSE
+316,Odor Sleuth,NORMAL,STATUS,0,100,40,0,SelectedTarget,0,"Negates the foe's Evasiveness and Ghost immunities.",FALSE
+317,Rock Tomb,ROCK,PHYSICAL,60,95,15,0,SelectedTarget,100,"Stops the foe from moving with rocks and lowers Speed.",FALSE
+318,Silver Wind,BUG,SPECIAL,60,100,5,0,SelectedTarget,10,"A powdery scale attack that may raise all stats.",FALSE
+319,Metal Sound,STEEL,STATUS,0,85,40,0,SelectedTarget,0,"Emits a horrible screech that sharply lowers Sp. Def.",FALSE
+320,Grass Whistle,GRASS,STATUS,0,55,15,0,SelectedTarget,100,"Lulls the foe into a deep sleep with a pleasant melody.",FALSE
+321,Tickle,NORMAL,STATUS,0,100,20,0,SelectedTarget,0,"Makes the foe laugh to lower Attack and Defense.",FALSE
+322,Cosmic Power,PSYCHIC,STATUS,0,0,20,0,User,0,"Raises Defense and Sp. Def.",FALSE
+323,Water Spout,WATER,SPECIAL,150,100,5,0,AllEnemies,0,"Inflicts more damage when the user's HP is higher.",FALSE
+324,Signal Beam,BUG,SPECIAL,75,100,15,0,SelectedTarget,10,"A sinister beam of light is shot at the foe. May also confuse.",FALSE
+325,Shadow Punch,GHOST,PHYSICAL,60,0,20,0,SelectedTarget,0,"The user throws a punch from the shadows. This attack never misses.",TRUE
+326,Extrasensory,PSYCHIC,SPECIAL,80,100,20,0,SelectedTarget,10,"Attacks with a peculiar power. May cause flinching.",FALSE
+327,Sky Uppercut,FIGHTING,PHYSICAL,85,90,15,0,SelectedTarget,0,"Strikes the foe with an uppercut thrown skyward.",TRUE
+328,Sand Tomb,GROUND,PHYSICAL,35,85,15,0,SelectedTarget,100,"Traps and hurts the foe for 4-5 turns.",FALSE
+329,Sheer Cold,ICE,SPECIAL,0,30,5,0,SelectedTarget,100,"A chilling attack that causes fainting if it hits.",FALSE
+330,Muddy Water,WATER,SPECIAL,90,85,10,0,AllEnemies,30,"Attacks with muddy water. May lower Accuracy.",FALSE
+331,Bullet Seed,GRASS,PHYSICAL,25,100,30,0,SelectedTarget,0,"Shoots 2 to 5 seeds in a row to strike the foe.",FALSE
+332,Aerial Ace,FLYING,PHYSICAL,60,0,20,0,SelectedTarget,0,"An extremely fast attack that never misses.",TRUE
+333,Icicle Spear,ICE,PHYSICAL,25,100,30,0,SelectedTarget,0,"Attacks the foe by firing 2 to 5 icicles in a row.",FALSE
+334,Iron Defense,STEEL,STATUS,0,0,15,0,User,0,"Hardens the body's surface to sharply raise Defense.",FALSE
+335,Block,NORMAL,STATUS,0,0,5,0,SelectedTarget,0,"Blocks the foe's way to prevent escape.",FALSE
+336,Howl,NORMAL,STATUS,0,0,40,0,User,0,"Howls to raise the spirit and boosts Attack.",FALSE
+337,Dragon Claw,DRAGON,PHYSICAL,80,100,15,0,SelectedTarget,0,"Slashes the foe with sharp claws.",TRUE
+338,Frenzy Plant,GRASS,SPECIAL,150,90,5,0,SelectedTarget,0,"Powerful, but leaves the user immobile the next turn.",FALSE
+339,Bulk Up,FIGHTING,STATUS,0,0,20,0,User,0,"Tenses muscles to boost Attack and Defense.",FALSE
+340,Bounce,FLYING,PHYSICAL,85,85,5,0,SelectedTarget,30,"Bounces up, then down the next turn. May paralyze.",TRUE
+341,Mud Shot,GROUND,SPECIAL,55,95,15,0,SelectedTarget,100,"Hurls mud at the foe and reduces Speed.",FALSE
+342,Poison Tail,POISON,PHYSICAL,50,100,25,0,SelectedTarget,10,"High critical-hit ratio. May also poison.",TRUE
+343,Covet,NORMAL,PHYSICAL,60,100,25,0,SelectedTarget,0,"Cutely begs to obtain an item held by the foe.",TRUE
+344,Volt Tackle,ELECTRIC,PHYSICAL,120,100,15,0,SelectedTarget,10,"A life-risking tackle that slightly hurts the user.",TRUE
+345,Magical Leaf,GRASS,SPECIAL,60,0,20,0,SelectedTarget,0,"Attacks with a strange leaf that cannot be evaded.",FALSE
+346,Water Sport,WATER,STATUS,0,0,15,0,All,0,"Weakens Fire-type attacks.",FALSE
+347,Calm Mind,PSYCHIC,STATUS,0,0,20,0,User,0,"Raises Special Attack and Special Defense.",FALSE
+348,Leaf Blade,GRASS,PHYSICAL,90,100,15,0,SelectedTarget,0,"Slashes with a sharp leaf. High critical-hit ratio.",TRUE
+349,Dragon Dance,DRAGON,STATUS,0,0,20,0,User,0,"A mystic, powerful dance that raises Attack and Speed.",FALSE
+350,Rock Blast,ROCK,PHYSICAL,25,90,10,0,SelectedTarget,0,"Hurls boulders at the foe 2 to 5 times in a row.",FALSE
+351,Shock Wave,ELECTRIC,SPECIAL,60,0,20,0,SelectedTarget,0,"The user strikes the target with a quick jolt of electricity. This attack never misses.",FALSE
+352,Water Pulse,WATER,SPECIAL,60,100,20,0,SelectedTarget,20,"An attack that may also leave the target confused.",FALSE
+353,Doom Desire,STEEL,SPECIAL,140,100,5,0,SelectedTarget,0,"Summons strong sunlight to attack 2 turns later.",FALSE
+354,Psycho Boost,PSYCHIC,SPECIAL,140,90,5,0,SelectedTarget,0,"Allows a full-power attack, but sharply lowers Sp. Atk.",FALSE
+355,Roost,FLYING,STATUS,0,0,10,0,User,0,"Restores the user's HP by half of its max HP.",FALSE
+356,Gravity,PSYCHIC,STATUS,0,0,5,0,All,0,"Intensifies gravity, making Flying moves unusable.",FALSE
+357,Miracle Eye,PSYCHIC,STATUS,0,0,40,0,SelectedTarget,0,"Negates the foe's Evasiveness and Dark immunities.",FALSE
+358,Wake-Up Slap,FIGHTING,PHYSICAL,70,100,10,0,SelectedTarget,0,"Powerful against sleeping foes, but also wakes them.",TRUE
+359,Hammer Arm,FIGHTING,PHYSICAL,100,90,15,0,SelectedTarget,0,"Swings a heavy, damaging arm. Lowers the user's Speed.",TRUE
+360,Gyro Ball,STEEL,PHYSICAL,0,100,5,0,SelectedTarget,0,"The slower the user, the greater the damage.",TRUE
+361,Healing Wish,PSYCHIC,STATUS,0,0,10,0,User,0,"The user faints to fully heal the incoming Pokémon.",FALSE
+362,Brine,WATER,SPECIAL,65,100,10,0,SelectedTarget,0,"Power doubles if the foe's HP is less than half.",FALSE
+363,Natural Gift,NORMAL,PHYSICAL,0,100,15,0,SelectedTarget,0,"Draws power from a berry. Type and power varies.",FALSE
+364,Feint,NORMAL,PHYSICAL,30,100,10,2,SelectedTarget,0,"An attack that hits a foe using Protect or Detect.",FALSE
+365,Pluck,FLYING,PHYSICAL,60,100,20,0,SelectedTarget,0,"Pecks the foe. If the foe is holding a Berry, the user eats it.",TRUE
+366,Tailwind,FLYING,STATUS,0,0,15,0,All,0,"Whips up a turbulent whirlwind that raises Speed.",FALSE
+367,Acupressure,NORMAL,STATUS,0,0,30,0,SelectedTarget,0,"Applies pressure to randomly raise one stat sharply.",FALSE
+368,Metal Burst,STEEL,PHYSICAL,0,100,10,0,SelectedTarget,0,"Retaliates any hit with greater power.",FALSE
+369,U-turn,BUG,PHYSICAL,70,100,20,0,SelectedTarget,0,"After making its attack, the user rushes back to switch.",TRUE
+370,Close Combat,FIGHTING,PHYSICAL,120,100,5,0,SelectedTarget,0,"Fights without guarding, lowering Defense and Sp. Def.",TRUE
+371,Payback,DARK,PHYSICAL,50,100,10,0,SelectedTarget,0,"Power doubles if the user moves after the target.",TRUE
+372,Assurance,DARK,PHYSICAL,60,100,10,0,SelectedTarget,0,"Power doubles if the foe has already taken damage.",TRUE
+373,Embargo,DARK,STATUS,0,100,15,0,SelectedTarget,0,"Prevents the foe from using any items.",FALSE
+374,Fling,DARK,PHYSICAL,0,100,10,0,SelectedTarget,0,"Flings the user's held item at the foe.",FALSE
+375,Psycho Shift,PSYCHIC,STATUS,0,100,10,0,SelectedTarget,0,"Casts the user's status condition onto the foe.",FALSE
+376,Trump Card,NORMAL,SPECIAL,0,0,5,0,SelectedTarget,0,"The fewer PP this move has, the greater its power.",FALSE
+377,Heal Block,PSYCHIC,STATUS,0,100,15,0,AllEnemies,0,"Prevents foes from recovering any HP.",FALSE
+378,Wring Out,NORMAL,SPECIAL,0,100,5,0,SelectedTarget,0,"The higher the foe's HP, the more damage caused.",TRUE
+379,Power Trick,PSYCHIC,STATUS,0,0,10,0,User,0,"The user swaps its Attack and Defense stats.",FALSE
+380,Gastro Acid,POISON,STATUS,0,100,10,0,SelectedTarget,0,"Stomach acid that suppresses the target's Ability.",FALSE
+381,Lucky Chant,NORMAL,STATUS,0,0,30,0,All,0,"Chants an incantation to prevent critical hits.",FALSE
+382,Me First,NORMAL,STATUS,0,0,20,0,SelectedTarget,0,"Cuts ahead of the foe to copy and use its move with greater power.",FALSE
+383,Copycat,NORMAL,STATUS,0,0,20,0,Self,0,"The user mimics the move used immediately before it.",FALSE
+384,Power Swap,PSYCHIC,STATUS,0,0,10,0,SelectedTarget,0,"Swaps changes to Attack and Sp. Atk with the foe.",FALSE
+385,Guard Swap,PSYCHIC,STATUS,0,0,10,0,SelectedTarget,0,"Swaps changes to Defense and Sp. Def with the foe.",FALSE
+386,Punishment,DARK,PHYSICAL,0,100,5,0,SelectedTarget,0,"Damage increases the more the target's stats are raised.",TRUE
+387,Last Resort,NORMAL,PHYSICAL,140,100,5,0,SelectedTarget,0,"Can only be used after all other moves are used.",TRUE
+388,Worry Seed,GRASS,STATUS,0,100,10,0,SelectedTarget,0,"Plants a seed that changes the foe's Ability to Insomnia.",FALSE
+389,Sucker Punch,DARK,PHYSICAL,70,100,5,1,SelectedTarget,0,"Strikes first, but fails if the foe is not preparing an attack.",TRUE
+390,Toxic Spikes,POISON,STATUS,0,0,20,0,AllEnemies,0,"Lays traps of poison spikes at the opponent's feet.",FALSE
+391,Heart Swap,PSYCHIC,STATUS,0,0,10,0,SelectedTarget,0,"Swaps all stat changes with the target.",FALSE
+392,Aqua Ring,WATER,STATUS,0,0,20,0,User,0,"Forms a veil of water that restores HP every turn.",FALSE
+393,Magnet Rise,ELECTRIC,STATUS,0,0,10,0,User,0,"The user levitates using electrically generated magnetism.",FALSE
+394,Flare Blitz,FIRE,PHYSICAL,120,100,15,0,SelectedTarget,10,"A life-risking charge that also hurts the user. May burn.",TRUE
+395,Force Palm,FIGHTING,PHYSICAL,60,100,10,0,SelectedTarget,30,"A shock wave is generated to strike. May paralyze.",TRUE
+396,Aura Sphere,FIGHTING,SPECIAL,80,0,20,0,SelectedTarget,0,"The user lets loose a blast of aura power from deep within its body at the target. This attack never misses.",FALSE
+397,Rock Polish,ROCK,STATUS,0,0,20,0,User,0,"Polishes the body to sharply raise Speed.",FALSE
+398,Poison Jab,POISON,PHYSICAL,80,100,20,0,SelectedTarget,30,"A tentacle or arm steeped in poison is used to strike.",TRUE
+399,Dark Pulse,DARK,SPECIAL,80,100,15,0,SelectedTarget,20,"Releases a horrible aura imbued with dark thoughts. May cause flinching.",FALSE
+400,Night Slash,DARK,PHYSICAL,70,100,15,0,SelectedTarget,0,"Slashes the foe the instant an opportunity arises. High critical-hit ratio.",TRUE
+401,Cross Poison,POISON,PHYSICAL,70,100,20,0,SelectedTarget,10,"A slashing attack that may also poison. High critical-hit ratio.",TRUE
+403,Air Slash,FLYING,SPECIAL,75,95,15,0,SelectedTarget,30,"An attack that may cause flinching.",FALSE
+405,Bug Buzz,BUG,SPECIAL,90,100,10,0,SelectedTarget,10,"The user vibrates its wings to generate a damaging sound wave. May lower SP. DEF.",FALSE
+416,Attack Order,BUG,PHYSICAL,90,100,15,0,SelectedTarget,0,"The user calls out its underlings to pummel the foe. High critical-hit ratio.",FALSE
+421,Shadow Claw,GHOST,PHYSICAL,70,100,15,0,SelectedTarget,0,"Slashes with a sharp claw made from shadows. High critical-hit ratio.",TRUE
+427,Psycho Cut,PSYCHIC,PHYSICAL,70,100,20,0,SelectedTarget,0,"Tears at the foe with blades formed by psychic power. High critical-hit ratio.",FALSE
+444,Stone Edge,ROCK,PHYSICAL,100,80,5,0,SelectedTarget,0,"Stabs the foe with sharpened stones. High critical-hit ratio.",FALSE
+450,Bug Bite,BUG,PHYSICAL,60,100,20,0,SelectedTarget,0,"Bites the foe. If the foe is holding a Berry, the user eats it.",TRUE
+460,Spacial Rend,DRAGON,SPECIAL,100,95,5,0,SelectedTarget,0,"Tears the foe, and space, asunder. High critical-hit ratio.",FALSE
+463,Magnet Bomb,STEEL,PHYSICAL,60,0,20,0,SelectedTarget,0,"The user launches steel bombs that stick to the target. This attack never misses.",FALSE
+467,Shadow Force,GHOST,PHYSICAL,120,100,5,0,SelectedTarget,0,"Disappears, then strikes the foe on the second turn. It hits even if the foe protects itself.",TRUE
+496,Echoed Voice,NORMAL,SPECIAL,40,100,15,0,SelectedTarget,0,"The user attacks the target with an echoing voice. If this move is used every turn, its power is increased.",FALSE
+529,Drill Run,GROUND,PHYSICAL,80,95,10,0,SelectedTarget,0,"Crashes into the foe like a drill. High critical-hit ratio.",TRUE
+542,Hurricane,FLYING,SPECIAL,110,70,10,0,SelectedTarget,30,"May confuse opponent. Never misses in rain.",FALSE
+554,Ice Burn,ICE,SPECIAL,140,90,5,0,SelectedTarget,30,"A 2-turn move that strikes the foe on the 2nd turn. May cause a burn.",FALSE
+566,Phantom Force,GHOST,PHYSICAL,90,100,10,0,SelectedTarget,0,"Disappears, then strikes the foe on the second turn. It hits even if the foe protects itself.",TRUE
+664,Sparkling Aria,WATER,SPECIAL,90,100,10,0,AllEnemies,0,"Heals the burns of any target it hits.",FALSE
+669,Solar Blade,GRASS,PHYSICAL,125,100,10,0,SelectedTarget,0,"Attacks on the second turn. No charge in harsh sunlight.",TRUE
+711,Meteor Beam,ROCK,SPECIAL,120,90,10,0,SelectedTarget,100,"Gathers space power and boosts Sp. Atk, then attacks the next turn.",FALSE
+793,Meteor Assault,DRAGON,PHYSICAL,150,100,5,0,SelectedTarget,0,"Attacks with a large meteor. User must recharge next turn.",FALSE

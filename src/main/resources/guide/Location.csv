@@ -1,0 +1,65 @@
+MapId,GridX,GridY,Name
+0,0,0,Pallet Town
+1,10,0,Player House F1
+2,11,0,Player House F2
+3,12,0,Rival House
+4,13,0,Oak lab
+5,0,-1,Route 1
+6,0,-2,Viridian City
+7,14,0,Pokemon Center (Viridian City)
+8,15,0,Pokemon Mart (Viridian City)
+9,16,0,Pokemon Academy (Viridian City)
+10,1,-2,Secret Place (bên phải Viridian City)
+11,0,-3,Viridian City - Route 2 (trên)
+12,1,-3,Unknown Place (Phía trên Secret Place - Viridian City)
+13,-1,-2,Viridian City - Route 22 (trái)
+14,17,0,NPC house (Viridian City) (bên trên Pokemon Academy)
+15,18,0,Gym (Viridian City)
+16,-2,-2,Route 22
+17,0,-4,Route 2 (P1) - Viridian Forest Entrance
+18,0,-5,Route 2 (P2) - Viridian Forest Exit
+19,19,0,Route 2 - Left Gate (bên trong)
+20,20,0,NPC house (Route 2) (bên dưới hang Diglett's Cave)
+21,21,0,Route 2 - Right Gate (bên trong)
+22,22,0,(North) Diglett's Cave Entrance (Route 2)
+23,23,0,(South) Diglett's Cave Entrance (Route 11)
+24,-1,-1,Unknown Place (bên trái Route 1)
+25,-1,0,Unknown Place (bên trái Pallet Town)
+26,1,-1,Unknown Place (bên phải Route 1)
+27,1,0,Unknown Place (bên phải Pallet Town)
+28,-1,-3,Unknown Place (bên trên Viridian City - Route 22)
+29,0,-6,Pewter City (main)
+30,25,0,Viridian Forest 0 (cổng vào - bên phải dưới)
+31,24,0,Viridian Forest 1 (bên trái dưới)
+32,25,-1,Viridian Forest 2 (bên phải trên)
+33,24,-1,Viridian Forest 3 (bên trái trên)
+34,27,0,Viridian Forest Gate (cổng ra)
+35,28,0,Pokemon Center (Pewter City)
+36,-1,-6,Pewter City - bên trái
+37,-1,-7,Pewter City - góc trên bên trái
+38,0,-7,Pewter City - bên trên
+39,-1,-5,Route 2 (P2) - bên trái
+40,-1,-4,Route 2 (P1) - bên trái
+41,1,-6,Route 3 - 0 (main)
+42,1,-7,Route 3 - 1 - bên trên
+43,2,-6,Route 3 - 2 (main) - bên phải
+44,2,-7,Route 3 - 3 (main) - ở trên 3-2
+45,3,-6,Route 3 - 2 (main) - dưới Route 4
+46,3,-7,Route 4 - 0 (main)
+47,4,-7,Route 4 - 1 (main) - bên phải
+48,4,-6,Route 4 - 2 - bên dưới 4-1
+49,29,0,Pokemon Center (Route 4)
+50,30,0,Mt. Moon F1 - 0 (Entrance)
+51,31,0,Mt. Moon F1 - 1 - bên phải
+52,31,-1,Mt. Moon F1 - 2 - bên phải trên
+53,30,-1,Mt. Moon F1 - 3 - bên trái trên
+54,33,0,Mt. Moon B1 - 0
+55,34,0,Mt. Moon B1 - 1
+56,34,1,Mt. Moon B1 - 2
+57,33,1,Mt. Moon B1 - 3
+58,36,0,Mt. Moon B2 - 0
+59,37,0,Mt. Moon B2 - 1
+60,37,1,Mt. Moon B2 - 2
+61,36,1,Mt. Moon B2 - 3
+62,39,0,Pewter City - Gym
+63,1,-5,

@@ -1,0 +1,79 @@
+ID,MapID,LocalCol,LocalRow,Text,NextIDs,SpeakerName
+RaisingMonsToo,0,,,"I'm raising POKeMON, too.\nWhen they get strong, they can protect me.",,Little Boy
+CanStoreItemsAndMonsInPC,0,,,Technology is incredible!\nYou can now store and recall items and POKeMON as data via PC.,,Chubby Man
+TownSign,0,26,31,PALLET TOWN Shades of your journey await!,,
+PlayersHouse,0,16,22,{PLAYER}'s house,,
+RivalsHouse,0,34,22,{RIVAL}'s house,,
+OakPokemonResearchLab,0,40,41,OAK POKeMON RESEARCH LAB,,
+YouShouldTakeQuickRest,1,,,MOM: {PLAYER}!\nYou should take a quick rest.,LookingGreatTakeCare,Mom
+LookingGreatTakeCare,1,,,"MOM: Oh, good! You and your POKeMON are looking great.\nTake care now!",,Mom
+MovieOnTVFourBoysOnRailroad,1,19,12,"There's a movie on TV.\nFour boys are walking on railroad tracks.\n...I better go, too.",,
+PressLRForHelp,2,31,11,"It's a posted notice...\nIf you're confused, ask for HELP!\nChat with and help out other trainers!",,
+PlayedWithNES,2,20,20,{PLAYER} played with the NES.\n...Okay!\nIt's time to go!,,
+LikeMeToGroomMon,3,,,"DAISY: Hi, {PLAYER}!\nGood timing.\nI'm about to have some tea.\nWould you like to join me?\nOh, but look.\nYour POKeMON are a little dirty.\nWould you like me to groom one?",,Rival's Mom
+OakIsGoingToHaveRadioShow,4,,,PROF. OAK is going to have his own radio show soon.\nThe program will be called PROF.\nOAK's POKeMON SEMINAR.,,Scientist
+Text_DaisyWillGroomMons,4,,,"Hi, {PLAYER}.\nI bet you've become good friends with your POKeMON.\nBy the way, did you know about DAISY?\nIf you show DAISY your POKeMON, she can tell how much it likes you.\nOccasionally, she will even groom a POKeMON for you.\nThis is a secret, so please don't tell anyone.",,Scientist
+OakIsAuthorityOnMons,4,,,"PROF. OAK may not look like much, but he's the authority on POKeMON.\nMany POKeMON TRAINERS hold him in high regard.",,
+EmailMessage,4,13,12,"There's an e-mail message here.\n...\nFinally!\nThe ultimate TRAINERS of the POKeMON LEAGUE are ready to take on all comers!\nBring your best POKeMON and see how you rate as a TRAINER!\nPOKeMON LEAGUE HQ INDIGO PLATEAU\nPROF. OAK, please visit us!\n...",,
+AllMonTypesHaveStrongAndWeakPoints,4,23,11,All POKeMON types have strong and weak points against others.,,
+,,,,,,
+RouteSign,5,26,56,ROUTE 1 PALLET TOWN - VIRIDIAN CITY,,
+WorkAtPokeMartTakeSample,5,,,"Hi!\nI work at a POKeMON MART.\nIt's part of a convenient chain selling all sorts of items.\nPlease, visit us in VIRIDIAN CITY.\nI know, I'll give you a sample.\nHere you go!",saler_opt1|saler_opt2,Saler
+saler_opt1,5,,,Obtain sample!,PutPotionAway,
+saler_opt2,5,,,More info...,ComeSeeUsIfYouNeedPokeBalls,
+PutPotionAway,5,,,{PLAYER} put the POTION away in the BAG's ITEMS POCKET.,,
+ComeSeeUsIfYouNeedPokeBalls,5,,,Please come see us if you need POKe BALLS for catching POKeMON.,,Saler
+CanJumpFromLedges,5,,,"See those ledges along the road?\nIt's a bit scary, but you can jump from them.\nYou can get back to PALLET TOWN quicker that way.",,Little Boy
+nurse_0,7,23,15,Welcome to our POKeMON CENTER in VIRIDIAN CITY!\nWe heal your POKeMON back to perfect health!\nShall we heal your POKeMON?,opt_yes|opt_no,Nurse Joy
+opt_yes,,,,Yes,heal_yes,
+opt_no,,,,No,heal_no,
+heal_yes,,,,OK. We'll need your POKeMON.\nThank you!\nYour POKeMON are fighting fit!\nWe hope to see you again!,,Nurse Joy
+heal_no,,,,We hope to see you again!,,Nurse Joy
+old_man_0,7,33,19,Please feel free to use that PC in the corner.\nThe receptionist told me so.\nIt's so kind of her!,,Old Man
+youngster_0,7,15,15,"POKEMON CENTER heal your tired, hurt or fainted POKEMON.\nThey make all POKEMON completely healthy.",,Youngster
+little_boy_0,7,17,23,"There's a POKEMON CENTER in every town ahead.\nThey charge no money, so don't be shy about healing POKEMON.",,Little Boy
+shop_cleck_0,8,16,15,"Hi, there!\nMay I help you?",opt_buy|opt_sale|opt_cancel,Shop Clerk
+opt_buy,,,,Buy,buy_yes,
+opt_sale,,,,Sale,sale_yes,
+opt_cancel,,,,Cancel,cancel_yes,
+buy_yes,,,,Here you are!,,
+sale_yes,,,,Give it to me!,,
+cancel_yes,,,,Please come again!,,
+youngster_1,,,,I've got to buy some POTIONS.\nYou never know when your POKEMON will need quick healing.,,Youngster
+little_boy_1,,,,"This shop does good business in ANTIDOTES, I've heard.",,Little Boy
+nurse_1,35,23,15,Welcome to our POKeMON CENTER in PEWTER CITY!\nWe heal your POKeMON back to perfect health!\nShall we heal your POKeMON?,opt_yes|opt_no,Nurse Joy
+youngster_2,30,,,I came here with some friends to catch us some BUG POKeMON!\nThey're all itching to get into some POKeMON battles!,,Youngster
+little_boy_2,30,,,"I was throwing POKeBALLS to catch POKeMON, and I ran out.\nThat's why you can never have too many POKeBALLS.",,Little Boy
+bug_catcher_0,30,,,Hey! You have POKeMON!\nCome on!\nLet's battle 'em!,,Bug Catcher - Rick
+bug_catcher_1,32,,,Hey! You have POKeMON!\nCome on!\nLet's battle 'em!,,Bug Catcher - Doug
+bug_catcher_2,32,,,Hey! You have POKeMON!\nCome on!\nLet's battle 'em!,,Bug Catcher - Anthony
+bug_catcher_3,33,,,Hey! You have POKeMON!\nCome on!\nLet's battle 'em!,,Bug Catcher - Charlie
+bug_catcher_4,33,,,Hey! You have POKeMON!\nCome on!\nLet's battle 'em!,,Bug Catcher - Sammy
+bug_catcher_0_defeated,30,,,"I ran out of POKeMON!\nBug POKeMON are still the best, though!",,Bug Catcher - Rick
+bug_catcher_1_defeated,32,,,"I ran out of POKeMON!\nBug POKeMON are still the best, though!",,Bug Catcher - Doug
+bug_catcher_2_defeated,32,,,No way! My BUG POKeMON lost?!\nI need to catch stronger bugs in the forest!,,Bug Catcher - Anthony
+bug_catcher_3_defeated,33,,,"You won!\nBut I'll be a BUG POKeMON master one day, just wait and see!",,Bug Catcher - Charlie
+bug_catcher_4_defeated,33,,,No way! My BUG POKeMON lost?!\nI need to catch stronger bugs in the forest!,,Bug Catcher - Sammy
+nurse_2,49,23,15,Welcome to our POKeMON CENTER in ROUTE 4!\nWe heal your POKeMON back to perfect health!\nShall we heal your POKeMON?,opt_yes|opt_no,Nurse Joy
+gym_guide_0,62,,,Chao mung ban den voi GYM ROCK cua thanh pho Pewter.,,Gym Guide
+camper_m_0,62,,,"Stop right there, kid!\nYou're ten thousand light-years from facing BROCK!",,Camper - Liam
+camper_m_0_defeated,62,,,You're pretty hot.\n…But not as hot as BROCK!,,Camper - Liam
+gym_leader_0,62,,,"So, you're here. I'm BROCK. I'm PEWTER's GYM LEADER.\nMy rock-hard willpower is evident even in my POKeMON.\nMy POKeMON are all rock hard, and have true-grit determination.\nThat's right - my POKeMON are all the ROCK type!\nFuhaha! You're going to challenge me knowing that you'll lose?\nThat's the TRAINER's honor that compels you to challenge me.\nFine, then!\nShow me your best!",,Gym Leader - Brock
+gym_leader_0_postbattle,62,,,There are all kinds of TRAINERS in this huge world of ours.\nYou appear to be very gifted as a POKeMON TRAINER.\nSo let me make a suggestion.\nGo to the GYM in CERULEAN and test your abilities.,brock_opt_0|brock_opt_1|brock_opt_2|brock_opt_3,Gym Leader - Brock
+brock_opt_0,,,,Receive Rock Badge!,gym_leader_0_defeated,
+brock_opt_1,,,,Receive TM39!,gym_leader_0_giveTM39,
+brock_opt_2,,,,What's TM39..?,gym_leader_0_explainTM39,
+brock_opt_3,,,,Nothing...,gym_leader_0_nothing,NULL
+gym_leader_0_defeated,,,,"I took you for granted, and so I lost.\nAs proof of your victory, I confer on you this...the official POKeMON LEAGUE BOULDERBADGE.\n""{Player} received the BOULDERBADGE from BROCK!""\nJust having the BOULDERBADGE makes your POKeMON more powerful.\nIt also enables the use of the move FLASH outside of battle.\nOf course, a POKeMON must know the move FLASH to use it.",brock_opt_0|brock_opt_1|brock_opt_2|brock_opt_3,Brock
+gym_leader_0_giveTM39,,,,{PLAYER} received TM39 from BROCK.,,
+gym_leader_0_explainTM39,,,,"A TM, Technical Machine, contains a technique for POKeMON.\nUsing a TM teaches the move it contains to a POKeMON.\nA TM is good for only one use.\nSo, when you use one, pick the POKeMON carefully.\nAnyways…\nTM39 contains ROCK TOMB.\nIt hurls boulders at the foe and lowers its SPEED.",brock_opt_0|brock_opt_1|brock_opt_2|brock_opt_3,Brock
+gym_leader_0_nothing,,,,Good luck!,,Brock
+gym_guide_0,62,,,"Hiya!\nDo you want to dream big?\nDo you dare to dream of becoming the POKeMON champ?\nI'm no TRAINER, but I can advise you on how to win.\nLet me take you to the top!",guide_0|guide_1,Gym Guide
+guide_0,,,,"Ok, continue...!",get_happen_0,
+guide_1,,,,Is it free?,get_happen_1,
+get_happen_0,,,,All right!\nLet's get happening!,advise_0,Gym Guide
+get_happen_1,,,,It's a free service!\nLet's get happening!,advise_0,Gym Guide
+advise_0,,,,"The first POKeMON out in a match is at the left of the POKeMON LIST.\nBy changing the order of POKeMON, you may gain an advantage.\nTry different orders to suit your opponent's party.",advise_1,Gym Guide
+advise_1,,,,Good luck!,,Gym Guide
+statue_0,62,26,34,PEWTER POKeMON GYM\nLEADER: BROCK\nWINNING TRAINERS: {RIVAL},,
+statue_1,62,18,34,PEWTER POKeMON GYM\nLEADER: BROCK\nWINNING TRAINERS: {RIVAL},,

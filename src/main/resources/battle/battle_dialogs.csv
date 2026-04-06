@@ -1,0 +1,19 @@
+WILD_ENCOUNTER,Wild %s appeared!
+SEND_OUT,Go! %s!
+ACTION_SELECT,What will\n%s do?
+USE_MOVE,%s used\n%s!
+FAINT_ENEMY,Wild %s\nfainted!
+FAINT_PLAYER,%s\nfainted!
+RUN_AWAY,Got away safely!
+CANT_ESCAPE,Can't escape!
+GAIN_EXP,%s gained\n%d EXP. Points!
+GAIN_MONEY,Player gained\n¥%d for winning!
+THROW_BALL,You threw a\nPOKE BALL!
+CATCH_SUCCESS,Gotcha! %s\nwas caught!
+CATCH_FAIL,Oh no! The Pokemon\nbroke free!
+NO_PP_LEFT,But there was no PP\nleft for this move!
+MOVE_MISSED,%s's attack\nmissed!
+NOT_VERY_EFFECTIVE,It's not very\neffective...
+SUPER_EFFECTIVE,It's super\neffective!
+NO_EFFECT,It doesn't affect\n%s...
+USE_STRUGGLE,%s used STRUGGLE!

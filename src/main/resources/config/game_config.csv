@@ -1,0 +1,9 @@
+Key,Value
+metronome_forced_move_id,175
+player_walk_speed,
+player_is_running,true
+always_catch_success,false
+exp_multiplier,1.5
+weather,SUN
+weather_turns,10
+show_pokemon_caught,false

@@ -1,0 +1,393 @@
+ID_PKM,Pokemon_Name,ID_ABILITY,Ability_Name,Type,Effect
+1,Bulbasaur,161,Overgrow,Normal,Powers up Grass-type moves in a pinch.
+1,Bulbasaur,27,Chlorophyll,Hidden,Boosts the Pokémon's Speed in sunshine.
+2,Ivysaur,161,Overgrow,Normal,Powers up Grass-type moves in a pinch.
+2,Ivysaur,27,Chlorophyll,Hidden,Boosts the Pokémon's Speed in sunshine.
+3,Venusaur,161,Overgrow,Normal,Powers up Grass-type moves in a pinch.
+3,Venusaur,27,Chlorophyll,Hidden,Boosts the Pokémon's Speed in sunshine.
+4,Charmander,23,Blaze,Normal,Powers up Fire-type moves in a pinch.
+4,Charmander,231,Solar Power,Hidden,"In sunshine, Sp. Atk is boosted but HP decreases."
+5,Charmeleon,23,Blaze,Normal,Powers up Fire-type moves in a pinch.
+5,Charmeleon,231,Solar Power,Hidden,"In sunshine, Sp. Atk is boosted but HP decreases."
+6,Charizard,23,Blaze,Normal,Powers up Fire-type moves in a pinch.
+6,Charizard,231,Solar Power,Hidden,"In sunshine, Sp. Atk is boosted but HP decreases."
+7,Squirtle,274,Torrent,Normal,Powers up Water-type moves in a pinch.
+7,Squirtle,192,Rain Dish,Hidden,The Pokémon gradually regains HP in rain.
+8,Wartortle,274,Torrent,Normal,Powers up Water-type moves in a pinch.
+8,Wartortle,192,Rain Dish,Hidden,The Pokémon gradually regains HP in rain.
+9,Blastoise,274,Torrent,Normal,Powers up Water-type moves in a pinch.
+9,Blastoise,192,Rain Dish,Hidden,The Pokémon gradually regains HP in rain.
+10,Caterpie,222,Shield Dust,Normal,Blocks the added effects of attacks taken.
+10,Caterpie,204,Run Away,Hidden,Enables a sure getaway from wild Pokémon.
+11,Metapod,219,Shed Skin,Normal,The Pokémon may heal its own status problems.
+12,Butterfree,34,Compound Eyes,Normal,The Pokémon's accuracy is boosted.
+12,Butterfree,273,Tinted Lens,Hidden,Powers up “not very effective” moves.
+13,Weedle,222,Shield Dust,Normal,Blocks the added effects of attacks taken.
+13,Weedle,204,Run Away,Hidden,Enables a sure getaway from wild Pokémon.
+14,Kakuna,219,Shed Skin,Normal,The Pokémon may heal its own status problems.
+15,Beedrill,256,Swarm,Normal,Powers up Bug-type moves in a pinch.
+15,Beedrill,228,Sniper,Hidden,Powers up moves if they become critical hits.
+16,Pidgey,119,Keen Eye,Normal,Prevents other Pokémon from lowering accuracy.
+16,Pidgey,263,Tangled Feet,Normal,Raises evasion if the Pokémon is confused.
+16,Pidgey,22,Big Pecks,Hidden,Protects the Pokémon from Defense-lowering attacks.
+17,Pidgeotto,119,Keen Eye,Normal,Prevents other Pokémon from lowering accuracy.
+17,Pidgeotto,263,Tangled Feet,Normal,Raises evasion if the Pokémon is confused.
+17,Pidgeotto,22,Big Pecks,Hidden,Protects the Pokémon from Defense-lowering attacks.
+18,Pidgeot,119,Keen Eye,Normal,Prevents other Pokémon from lowering accuracy.
+18,Pidgeot,263,Tangled Feet,Normal,Raises evasion if the Pokémon is confused.
+18,Pidgeot,22,Big Pecks,Hidden,Protects the Pokémon from Defense-lowering attacks.
+19,Rattata,204,Run Away,Normal,Enables a sure getaway from wild Pokémon.
+19,Rattata,90,Guts,Normal,Boosts Attack if there is a status problem.
+19,Rattata,100,Hustle,Hidden,"Boosts the Attack stat, but lowers accuracy."
+20,Raticate,204,Run Away,Normal,Enables a sure getaway from wild Pokémon.
+20,Raticate,90,Guts,Normal,Boosts Attack if there is a status problem.
+20,Raticate,100,Hustle,Hidden,"Boosts the Attack stat, but lowers accuracy."
+21,Spearow,119,Keen Eye,Normal,Prevents other Pokémon from lowering accuracy.
+21,Spearow,228,Sniper,Hidden,Powers up moves if they become critical hits.
+22,Fearow,119,Keen Eye,Normal,Prevents other Pokémon from lowering accuracy.
+22,Fearow,228,Sniper,Hidden,Powers up moves if they become critical hits.
+23,Ekans,114,Intimidate,Normal,Lowers the foe's Attack stat.
+23,Ekans,219,Shed Skin,Normal,The Pokémon may heal its own status problems.
+23,Ekans,286,Unnerve,Hidden,Makes the foe nervous and unable to eat Berries.
+24,Arbok,114,Intimidate,Normal,Lowers the foe's Attack stat.
+24,Arbok,219,Shed Skin,Normal,The Pokémon may heal its own status problems.
+24,Arbok,286,Unnerve,Hidden,Makes the foe nervous and unable to eat Berries.
+25,Pikachu,241,Static,Normal,Contact with the Pokémon may cause paralysis.
+25,Pikachu,125,Lightning Rod,Hidden,Draws in all Electric-type moves to up Sp. Attack.
+26,Raichu,241,Static,Normal,Contact with the Pokémon may cause paralysis.
+26,Raichu,125,Lightning Rod,Hidden,Draws in all Electric-type moves to up Sp. Attack.
+27,Sandshrew,209,Sand Veil,Normal,Boosts the Pokémon's evasion in a sandstorm.
+27,Sandshrew,206,Sand Rush,Hidden,Boosts the Pokémon's Speed in a sandstorm.
+28,Sandslash,209,Sand Veil,Normal,Boosts the Pokémon's evasion in a sandstorm.
+28,Sandslash,206,Sand Rush,Hidden,Boosts the Pokémon's Speed in a sandstorm.
+29,Nidoran F,171,Poison Point,Normal,Contact with the Pokémon may poison the attacker.
+29,Nidoran F,199,Rivalry,Normal,Deals more damage to a Pokémon of same gender.
+29,Nidoran F,100,Hustle,Hidden,"Boosts the Attack stat, but lowers accuracy."
+30,Nidorina,171,Poison Point,Normal,Contact with the Pokémon may poison the attacker.
+30,Nidorina,199,Rivalry,Normal,Deals more damage to a Pokémon of same gender.
+30,Nidorina,100,Hustle,Hidden,"Boosts the Attack stat, but lowers accuracy."
+31,Nidoqueen,171,Poison Point,Normal,Contact with the Pokémon may poison the attacker.
+31,Nidoqueen,199,Rivalry,Normal,Deals more damage to a Pokémon of same gender.
+31,Nidoqueen,220,Sheer Force,Hidden,Removes added effects to increase move damage.
+32,Nidoran M,171,Poison Point,Normal,Contact with the Pokémon may poison the attacker.
+32,Nidoran M,199,Rivalry,Normal,Deals more damage to a Pokémon of same gender.
+32,Nidoran M,100,Hustle,Hidden,"Boosts the Attack stat, but lowers accuracy."
+33,Nidorino,171,Poison Point,Normal,Contact with the Pokémon may poison the attacker.
+33,Nidorino,199,Rivalry,Normal,Deals more damage to a Pokémon of same gender.
+33,Nidorino,100,Hustle,Hidden,"Boosts the Attack stat, but lowers accuracy."
+34,Nidoking,171,Poison Point,Normal,Contact with the Pokémon may poison the attacker.
+34,Nidoking,199,Rivalry,Normal,Deals more damage to a Pokémon of same gender.
+34,Nidoking,220,Sheer Force,Hidden,Removes added effects to increase move damage.
+35,Clefairy,42,Cute Charm,Normal,Contact with the Pokémon may cause infatuation.
+35,Clefairy,132,Magic Guard,Normal,Protects the Pokémon from indirect damage.
+35,Clefairy,75,Friend Guard,Hidden,Reduces damage done to allies.
+36,Clefable,42,Cute Charm,Normal,Contact with the Pokémon may cause infatuation.
+36,Clefable,132,Magic Guard,Normal,Protects the Pokémon from indirect damage.
+36,Clefable,284,Unaware,Hidden,Ignores any stat changes in the Pokémon.
+37,Vulpix,69,Flash Fire,Normal,It powers up Fire-type moves if it's hit by one.
+37,Vulpix,56,Drought,Hidden,Turns the sunlight harsh when the Pokémon enters a battle.
+38,Ninetales,69,Flash Fire,Normal,It powers up Fire-type moves if it's hit by one.
+38,Ninetales,56,Drought,Hidden,Turns the sunlight harsh when the Pokémon enters a battle.
+39,Jigglypuff,42,Cute Charm,Normal,Contact with the Pokémon may cause infatuation.
+39,Jigglypuff,33,Competitive,Normal,Sharply raises Special Attack when the Pokémon's stats are lowered.
+39,Jigglypuff,75,Friend Guard,Hidden,Reduces damage done to allies.
+40,Wigglytuff,42,Cute Charm,Normal,Contact with the Pokémon may cause infatuation.
+40,Wigglytuff,33,Competitive,Normal,Sharply raises Special Attack when the Pokémon's stats are lowered.
+40,Wigglytuff,76,Frisk,Hidden,The Pokémon can check a foe's held item.
+41,Zubat,112,Inner Focus,Normal,The Pokémon is protected from flinching.
+41,Zubat,110,Infiltrator,Hidden,Passes through the foe's barrier and strikes.
+42,Golbat,112,Inner Focus,Normal,The Pokémon is protected from flinching.
+42,Golbat,110,Infiltrator,Hidden,Passes through the foe's barrier and strikes.
+43,Oddish,27,Chlorophyll,Normal,Boosts the Pokémon's Speed in sunshine.
+43,Oddish,204,Run Away,Hidden,Enables a sure getaway from wild Pokémon.
+44,Gloom,27,Chlorophyll,Normal,Boosts the Pokémon's Speed in sunshine.
+44,Gloom,246,Stench,Hidden,The stench may cause the target to flinch.
+45,Vileplume,27,Chlorophyll,Normal,Boosts the Pokémon's Speed in sunshine.
+45,Vileplume,60,Effect Spore,Hidden,Contact may poison or cause paralysis or sleep.
+46,Paras,60,Effect Spore,Normal,Contact may poison or cause paralysis or sleep.
+46,Paras,57,Dry Skin,Normal,Reduces HP if it is hot. Water restores HP.
+46,Paras,43,Damp,Hidden,Prevents the use of self-destructing moves.
+47,Parasect,60,Effect Spore,Normal,Contact may poison or cause paralysis or sleep.
+47,Parasect,57,Dry Skin,Normal,Reduces HP if it is hot. Water restores HP.
+47,Parasect,43,Damp,Hidden,Prevents the use of self-destructing moves.
+48,Venonat,34,Compound Eyes,Normal,The Pokémon's accuracy is boosted.
+48,Venonat,273,Tinted Lens,Normal,Powers up “not very effective” moves.
+48,Venonat,204,Run Away,Hidden,Enables a sure getaway from wild Pokémon.
+49,Venomoth,222,Shield Dust,Normal,Blocks the added effects of attacks taken.
+49,Venomoth,273,Tinted Lens,Normal,Powers up “not very effective” moves.
+49,Venomoth,304,Wonder Skin,Hidden,Makes status-changing moves more likely to miss.
+50,Diglett,209,Sand Veil,Normal,Boosts the Pokémon's evasion in a sandstorm.
+50,Diglett,9,Arena Trap,Normal,Prevents the foe from fleeing.
+50,Diglett,205,Sand Force,Hidden,Boosts certain moves' power in a sandstorm.
+51,Dugtrio,209,Sand Veil,Normal,Boosts the Pokémon's evasion in a sandstorm.
+51,Dugtrio,9,Arena Trap,Normal,Prevents the foe from fleeing.
+51,Dugtrio,205,Sand Force,Hidden,Boosts certain moves' power in a sandstorm.
+52,Meowth,167,Pickup,Normal,The Pokémon may pick up items.
+52,Meowth,265,Technician,Normal,Powers up the Pokémon's weaker moves.
+52,Meowth,286,Unnerve,Hidden,Makes the foe nervous and unable to eat Berries.
+53,Persian,126,Limber,Normal,The Pokémon is protected from paralysis.
+53,Persian,265,Technician,Normal,Powers up the Pokémon's weaker moves.
+53,Persian,286,Unnerve,Hidden,Makes the foe nervous and unable to eat Berries.
+54,Psyduck,43,Damp,Normal,Prevents the use of self-destructing moves.
+54,Psyduck,29,Cloud Nine,Normal,Eliminates the effects of weather.
+54,Psyduck,258,Swift Swim,Hidden,Boosts the Pokémon's Speed in rain.
+55,Golduck,43,Damp,Normal,Prevents the use of self-destructing moves.
+55,Golduck,29,Cloud Nine,Normal,Eliminates the effects of weather.
+55,Golduck,258,Swift Swim,Hidden,Boosts the Pokémon's Speed in rain.
+56,Mankey,290,Vital Spirit,Normal,Prevents the Pokémon from falling asleep.
+56,Mankey,6,Anger Point,Normal,Maxes Attack after taking a critical hit.
+56,Mankey,49,Defiant,Hidden,Sharply raises Attack when the Pokémon's stats are lowered.
+57,Primeape,290,Vital Spirit,Normal,Prevents the Pokémon from falling asleep.
+57,Primeape,6,Anger Point,Normal,Maxes Attack after taking a critical hit.
+57,Primeape,49,Defiant,Hidden,Sharply raises Attack when the Pokémon's stats are lowered.
+58,Growlithe,114,Intimidate,Normal,Lowers the foe's Attack stat.
+58,Growlithe,69,Flash Fire,Normal,It powers up Fire-type moves if it's hit by one.
+58,Growlithe,118,Justified,Hidden,Raises Attack when hit by a Dark-type move.
+59,Arcanine,114,Intimidate,Normal,Lowers the foe's Attack stat.
+59,Arcanine,69,Flash Fire,Normal,It powers up Fire-type moves if it's hit by one.
+59,Arcanine,118,Justified,Hidden,Raises Attack when hit by a Dark-type move.
+60,Poliwag,293,Water Absorb,Normal,Restores HP if hit by a Water-type move.
+60,Poliwag,43,Damp,Normal,Prevents the use of self-destructing moves.
+60,Poliwag,258,Swift Swim,Hidden,Boosts the Pokémon's Speed in rain.
+61,Poliwhirl,293,Water Absorb,Normal,Restores HP if hit by a Water-type move.
+61,Poliwhirl,43,Damp,Normal,Prevents the use of self-destructing moves.
+61,Poliwhirl,258,Swift Swim,Hidden,Boosts the Pokémon's Speed in rain.
+62,Poliwrath,293,Water Absorb,Normal,Restores HP if hit by a Water-type move.
+62,Poliwrath,43,Damp,Normal,Prevents the use of self-destructing moves.
+62,Poliwrath,258,Swift Swim,Hidden,Boosts the Pokémon's Speed in rain.
+63,Abra,261,Synchronize,Normal,"Passes a burn, poison, or paralysis to the foe."
+63,Abra,112,Inner Focus,Normal,The Pokémon is protected from flinching.
+63,Abra,132,Magic Guard,Hidden,Protects the Pokémon from indirect damage.
+64,Kadabra,261,Synchronize,Normal,"Passes a burn, poison, or paralysis to the foe."
+64,Kadabra,112,Inner Focus,Normal,The Pokémon is protected from flinching.
+64,Kadabra,132,Magic Guard,Hidden,Protects the Pokémon from indirect damage.
+65,Alakazam,261,Synchronize,Normal,"Passes a burn, poison, or paralysis to the foe."
+65,Alakazam,112,Inner Focus,Normal,The Pokémon is protected from flinching.
+65,Alakazam,132,Magic Guard,Hidden,Protects the Pokémon from indirect damage.
+66,Machop,90,Guts,Normal,Boosts Attack if there is a status problem.
+66,Machop,155,No Guard,Normal,Ensures attacks by or against the Pokémon land.
+66,Machop,242,Steadfast,Hidden,Raises Speed each time the Pokémon flinches.
+67,Machoke,90,Guts,Normal,Boosts Attack if there is a status problem.
+67,Machoke,155,No Guard,Normal,Ensures attacks by or against the Pokémon land.
+67,Machoke,242,Steadfast,Hidden,Raises Speed each time the Pokémon flinches.
+68,Machamp,90,Guts,Normal,Boosts Attack if there is a status problem.
+68,Machamp,155,No Guard,Normal,Ensures attacks by or against the Pokémon land.
+68,Machamp,242,Steadfast,Hidden,Raises Speed each time the Pokémon flinches.
+69,Bellsprout,27,Chlorophyll,Normal,Boosts the Pokémon's Speed in sunshine.
+69,Bellsprout,81,Gluttony,Hidden,Encourages the early use of a held Berry.
+70,Weepinbell,27,Chlorophyll,Normal,Boosts the Pokémon's Speed in sunshine.
+70,Weepinbell,81,Gluttony,Hidden,Encourages the early use of a held Berry.
+71,Victreebel,27,Chlorophyll,Normal,Boosts the Pokémon's Speed in sunshine.
+71,Victreebel,81,Gluttony,Hidden,Encourages the early use of a held Berry.
+72,Tentacool,28,Clear Body,Normal,Prevents other Pokémon from lowering its stats.
+72,Tentacool,128,Liquid Ooze,Normal,Damages attackers using any draining move.
+72,Tentacool,192,Rain Dish,Hidden,The Pokémon gradually regains HP in rain.
+73,Tentacruel,28,Clear Body,Normal,Prevents other Pokémon from lowering its stats.
+73,Tentacruel,128,Liquid Ooze,Normal,Damages attackers using any draining move.
+73,Tentacruel,192,Rain Dish,Hidden,The Pokémon gradually regains HP in rain.
+74,Geodude,201,Rock Head,Normal,Protects the Pokémon from recoil damage.
+74,Geodude,250,Sturdy,Normal,It cannot be knocked out with one hit.
+74,Geodude,209,Sand Veil,Hidden,Boosts the Pokémon's evasion in a sandstorm.
+75,Graveler,201,Rock Head,Normal,Protects the Pokémon from recoil damage.
+75,Graveler,250,Sturdy,Normal,It cannot be knocked out with one hit.
+75,Graveler,209,Sand Veil,Hidden,Boosts the Pokémon's evasion in a sandstorm.
+76,Golem,201,Rock Head,Normal,Protects the Pokémon from recoil damage.
+76,Golem,250,Sturdy,Normal,It cannot be knocked out with one hit.
+76,Golem,209,Sand Veil,Hidden,Boosts the Pokémon's evasion in a sandstorm.
+77,Ponyta,204,Run Away,Normal,Enables a sure getaway from wild Pokémon.
+77,Ponyta,69,Flash Fire,Normal,It powers up Fire-type moves if it's hit by one.
+77,Ponyta,67,Flame Body,Hidden,Contact with the Pokémon may burn the attacker.
+78,Rapidash,204,Run Away,Normal,Enables a sure getaway from wild Pokémon.
+78,Rapidash,69,Flash Fire,Normal,It powers up Fire-type moves if it's hit by one.
+78,Rapidash,67,Flame Body,Hidden,Contact with the Pokémon may burn the attacker.
+79,Slowpoke,157,Oblivious,Normal,Prevents it from becoming infatuated.
+79,Slowpoke,162,Own Tempo,Normal,Prevents the Pokémon from becoming confused.
+79,Slowpoke,197,Regenerator,Hidden,Restores a little HP when withdrawn from battle.
+80,Slowbro,157,Oblivious,Normal,Prevents it from becoming infatuated.
+80,Slowbro,162,Own Tempo,Normal,Prevents the Pokémon from becoming confused.
+80,Slowbro,197,Regenerator,Hidden,Restores a little HP when withdrawn from battle.
+81,Magnemite,135,Magnet Pull,Normal,Prevents Steel-type Pokémon from escaping.
+81,Magnemite,250,Sturdy,Normal,It cannot be knocked out with one hit.
+81,Magnemite,5,Analytic,Hidden,Boosts move power when the Pokémon moves last.
+82,Magneton,135,Magnet Pull,Normal,Prevents Steel-type Pokémon from escaping.
+82,Magneton,250,Sturdy,Normal,It cannot be knocked out with one hit.
+82,Magneton,5,Analytic,Hidden,Boosts move power when the Pokémon moves last.
+83,Farfetch'd,119,Keen Eye,Normal,Prevents other Pokémon from lowering accuracy.
+83,Farfetch'd,112,Inner Focus,Normal,The Pokémon is protected from flinching.
+83,Farfetch'd,49,Defiant,Hidden,Sharply raises Attack when the Pokémon's stats are lowered.
+84,Doduo,204,Run Away,Normal,Enables a sure getaway from wild Pokémon.
+84,Doduo,58,Early Bird,Normal,The Pokémon awakens quickly from sleep.
+84,Doduo,263,Tangled Feet,Hidden,Raises evasion if the Pokémon is confused.
+85,Dodrio,204,Run Away,Normal,Enables a sure getaway from wild Pokémon.
+85,Dodrio,58,Early Bird,Normal,The Pokémon awakens quickly from sleep.
+85,Dodrio,263,Tangled Feet,Hidden,Raises evasion if the Pokémon is confused.
+86,Seel,272,Thick Fat,Normal,Ups resistance to Fire- and Ice-type moves.
+86,Seel,101,Hydration,Normal,Heals status problems if it is raining.
+86,Seel,103,Ice Body,Hidden,The Pokémon gradually regains HP in a hailstorm.
+87,Dewgong,272,Thick Fat,Normal,Ups resistance to Fire- and Ice-type moves.
+87,Dewgong,101,Hydration,Normal,Heals status problems if it is raining.
+87,Dewgong,103,Ice Body,Hidden,The Pokémon gradually regains HP in a hailstorm.
+88,Grimer,246,Stench,Normal,The stench may cause the target to flinch.
+88,Grimer,247,Sticky Hold,Normal,Protects the Pokémon from item theft.
+88,Grimer,173,Poison Touch,Hidden,May poison targets when a Pokémon makes contact.
+89,Muk,246,Stench,Normal,The stench may cause the target to flinch.
+89,Muk,247,Sticky Hold,Normal,Protects the Pokémon from item theft.
+89,Muk,173,Poison Touch,Hidden,May poison targets when a Pokémon makes contact.
+90,Shellder,221,Shell Armor,Normal,The Pokémon is protected against critical hits.
+90,Shellder,225,Skill Link,Normal,Increases the frequency of multi-strike moves.
+90,Shellder,160,Overcoat,Hidden,Protects the Pokémon from weather damage.
+91,Cloyster,221,Shell Armor,Normal,The Pokémon is protected against critical hits.
+91,Cloyster,225,Skill Link,Normal,Increases the frequency of multi-strike moves.
+91,Cloyster,160,Overcoat,Hidden,Protects the Pokémon from weather damage.
+92,Gastly,122,Levitate,Normal,Gives immunity to Ground type moves.
+93,Haunter,122,Levitate,Normal,Gives immunity to Ground type moves.
+94,Gengar,41,Cursed Body,Normal,May disable a move used on the Pokémon.
+95,Onix,201,Rock Head,Normal,Protects the Pokémon from recoil damage.
+95,Onix,250,Sturdy,Normal,It cannot be knocked out with one hit.
+95,Onix,297,Weak Armor,Hidden,Physical attacks lower Defense and raise Speed.
+96,Drowzee,113,Insomnia,Normal,Prevents the Pokémon from falling asleep.
+96,Drowzee,74,Forewarn,Normal,Determines what moves a foe has.
+96,Drowzee,112,Inner Focus,Hidden,The Pokémon is protected from flinching.
+97,Hypno,113,Insomnia,Normal,Prevents the Pokémon from falling asleep.
+97,Hypno,74,Forewarn,Normal,Determines what moves a foe has.
+97,Hypno,112,Inner Focus,Hidden,The Pokémon is protected from flinching.
+98,Krabby,102,Hyper Cutter,Normal,Prevents other Pokémon from lowering Attack stat.
+98,Krabby,221,Shell Armor,Normal,The Pokémon is protected against critical hits.
+98,Krabby,220,Sheer Force,Hidden,Removes added effects to increase move damage.
+99,Kingler,102,Hyper Cutter,Normal,Prevents other Pokémon from lowering Attack stat.
+99,Kingler,221,Shell Armor,Normal,The Pokémon is protected against critical hits.
+99,Kingler,220,Sheer Force,Hidden,Removes added effects to increase move damage.
+100,Voltorb,234,Soundproof,Normal,Gives immunity to sound-based moves.
+100,Voltorb,241,Static,Normal,Contact with the Pokémon may cause paralysis.
+100,Voltorb,3,Aftermath,Hidden,Damages the attacker landing the finishing hit.
+101,Electrode,234,Soundproof,Normal,Gives immunity to sound-based moves.
+101,Electrode,241,Static,Normal,Contact with the Pokémon may cause paralysis.
+101,Electrode,3,Aftermath,Hidden,Damages the attacker landing the finishing hit.
+102,Exeggcute,27,Chlorophyll,Normal,Boosts the Pokémon's Speed in sunshine.
+102,Exeggcute,92,Harvest,Hidden,May create another Berry after one is used.
+103,Exeggutor,27,Chlorophyll,Normal,Boosts the Pokémon's Speed in sunshine.
+103,Exeggutor,92,Harvest,Hidden,May create another Berry after one is used.
+104,Cubone,201,Rock Head,Normal,Protects the Pokémon from recoil damage.
+104,Cubone,125,Lightning Rod,Normal,Draws in all Electric-type moves to up Sp. Attack.
+104,Cubone,17,Battle Armor,Hidden,The Pokémon is protected against critical hits.
+105,Marowak,201,Rock Head,Normal,Protects the Pokémon from recoil damage.
+105,Marowak,125,Lightning Rod,Normal,Draws in all Electric-type moves to up Sp. Attack.
+105,Marowak,17,Battle Armor,Hidden,The Pokémon is protected against critical hits.
+106,Hitmonlee,126,Limber,Normal,The Pokémon is protected from paralysis.
+106,Hitmonlee,195,Reckless,Normal,Powers up moves that have recoil damage.
+106,Hitmonlee,285,Unburden,Hidden,Raises Speed if a held item is used.
+107,Hitmonchan,119,Keen Eye,Normal,Prevents other Pokémon from lowering accuracy.
+107,Hitmonchan,117,Iron Fist,Normal,Boosts the power of punching moves.
+107,Hitmonchan,112,Inner Focus,Hidden,The Pokémon is protected from flinching.
+108,Lickitung,162,Own Tempo,Normal,Prevents the Pokémon from becoming confused.
+108,Lickitung,157,Oblivious,Normal,Prevents it from becoming infatuated.
+108,Lickitung,29,Cloud Nine,Hidden,Eliminates the effects of weather.
+109,Koffing,122,Levitate,Normal,Gives immunity to Ground type moves.
+110,Weezing,122,Levitate,Normal,Gives immunity to Ground type moves.
+110,Weezing,154,Neutralizing Gas,Hidden,Neutralizes abilities of all Pokémon in battle.
+111,Rhyhorn,125,Lightning Rod,Normal,Draws in all Electric-type moves to up Sp. Attack.
+111,Rhyhorn,201,Rock Head,Normal,Protects the Pokémon from recoil damage.
+111,Rhyhorn,195,Reckless,Hidden,Powers up moves that have recoil damage.
+112,Rhydon,125,Lightning Rod,Normal,Draws in all Electric-type moves to up Sp. Attack.
+112,Rhydon,201,Rock Head,Normal,Protects the Pokémon from recoil damage.
+112,Rhydon,195,Reckless,Hidden,Powers up moves that have recoil damage.
+113,Chansey,152,Natural Cure,Normal,All status problems heal when it switches out.
+113,Chansey,215,Serene Grace,Normal,Boosts the likelihood of added effects appearing.
+113,Chansey,93,Healer,Hidden,May heal an ally's status conditions.
+114,Tangela,27,Chlorophyll,Normal,Boosts the Pokémon's Speed in sunshine.
+114,Tangela,121,Leaf Guard,Normal,Prevents problems with status in sunny weather.
+114,Tangela,197,Regenerator,Hidden,Restores a little HP when withdrawn from battle.
+115,Kangaskhan,58,Early Bird,Normal,The Pokémon awakens quickly from sleep.
+115,Kangaskhan,212,Scrappy,Normal,Enables moves to hit Ghost-type Pokémon.
+115,Kangaskhan,112,Inner Focus,Hidden,The Pokémon is protected from flinching.
+116,Horsea,258,Swift Swim,Normal,Boosts the Pokémon's Speed in rain.
+116,Horsea,228,Sniper,Normal,Powers up moves if they become critical hits.
+116,Horsea,43,Damp,Hidden,Prevents the use of self-destructing moves.
+117,Seadra,258,Swift Swim,Normal,Boosts the Pokémon's Speed in rain.
+117,Seadra,228,Sniper,Normal,Powers up moves if they become critical hits.
+117,Seadra,43,Damp,Hidden,Prevents the use of self-destructing moves.
+118,Goldeen,258,Swift Swim,Normal,Boosts the Pokémon's Speed in rain.
+118,Goldeen,296,Water Veil,Normal,Prevents the Pokémon from getting a burn.
+118,Goldeen,125,Lightning Rod,Hidden,Draws in all Electric-type moves to up Sp. Attack.
+119,Seaking,258,Swift Swim,Normal,Boosts the Pokémon's Speed in rain.
+119,Seaking,296,Water Veil,Normal,Prevents the Pokémon from getting a burn.
+119,Seaking,125,Lightning Rod,Hidden,Draws in all Electric-type moves to up Sp. Attack.
+120,Staryu,106,Illuminate,Normal,Raises the likelihood of meeting wild Pokémon.
+120,Staryu,152,Natural Cure,Normal,All status problems heal when it switches out.
+120,Staryu,5,Analytic,Hidden,Boosts move power when the Pokémon moves last.
+121,Starmie,106,Illuminate,Normal,Raises the likelihood of meeting wild Pokémon.
+121,Starmie,152,Natural Cure,Normal,All status problems heal when it switches out.
+121,Starmie,5,Analytic,Hidden,Boosts move power when the Pokémon moves last.
+122,Mr. Mime,234,Soundproof,Normal,Gives immunity to sound-based moves.
+122,Mr. Mime,66,Filter,Normal,Reduces damage from super-effective attacks.
+122,Mr. Mime,265,Technician,Hidden,Powers up the Pokémon's weaker moves.
+123,Scyther,256,Swarm,Normal,Powers up Bug-type moves in a pinch.
+123,Scyther,265,Technician,Normal,Powers up the Pokémon's weaker moves.
+123,Scyther,242,Steadfast,Hidden,Raises Speed each time the Pokémon flinches.
+124,Jynx,157,Oblivious,Normal,Prevents it from becoming infatuated.
+124,Jynx,74,Forewarn,Normal,Determines what moves a foe has.
+124,Jynx,57,Dry Skin,Hidden,Reduces HP if it is hot. Water restores HP.
+125,Electabuzz,241,Static,Normal,Contact with the Pokémon may cause paralysis.
+125,Electabuzz,290,Vital Spirit,Hidden,Prevents the Pokémon from falling asleep.
+126,Magmar,67,Flame Body,Normal,Contact with the Pokémon may burn the attacker.
+126,Magmar,290,Vital Spirit,Hidden,Prevents the Pokémon from falling asleep.
+127,Pinsir,102,Hyper Cutter,Normal,Prevents other Pokémon from lowering Attack stat.
+127,Pinsir,144,Mold Breaker,Normal,Moves can be used regardless of Abilities.
+127,Pinsir,147,Moxie,Hidden,Boosts Attack after knocking out any Pokémon.
+128,Tauros,114,Intimidate,Normal,Lowers the foe's Attack stat.
+128,Tauros,6,Anger Point,Normal,Maxes Attack after taking a critical hit.
+128,Tauros,220,Sheer Force,Hidden,Removes added effects to increase move damage.
+129,Magikarp,258,Swift Swim,Normal,Boosts the Pokémon's Speed in rain.
+129,Magikarp,193,Rattled,Hidden,"Bug, Ghost or Dark type moves scare it and boost its Speed."
+130,Gyarados,114,Intimidate,Normal,Lowers the foe's Attack stat.
+130,Gyarados,147,Moxie,Hidden,Boosts Attack after knocking out any Pokémon.
+131,Lapras,293,Water Absorb,Normal,Restores HP if hit by a Water-type move.
+131,Lapras,221,Shell Armor,Normal,The Pokémon is protected against critical hits.
+131,Lapras,101,Hydration,Hidden,Heals status problems if it is raining.
+132,Ditto,126,Limber,Normal,The Pokémon is protected from paralysis.
+132,Ditto,109,Imposter,Hidden,It transforms itself into the Pokémon it is facing.
+133,Eevee,204,Run Away,Normal,Enables a sure getaway from wild Pokémon.
+133,Eevee,1,Adaptability,Normal,Powers up moves of the same type.
+133,Eevee,8,Anticipation,Hidden,Senses a foe's dangerous moves.
+134,Vaporeon,293,Water Absorb,Normal,Restores HP if hit by a Water-type move.
+134,Vaporeon,101,Hydration,Hidden,Heals status problems if it is raining.
+135,Jolteon,291,Volt Absorb,Normal,Restores HP if hit by an Electric-type move.
+135,Jolteon,191,Quick Feet,Hidden,Boosts Speed if there is a status problem.
+136,Flareon,69,Flash Fire,Normal,It powers up Fire-type moves if it's hit by one.
+136,Flareon,90,Guts,Hidden,Boosts Attack if there is a status problem.
+137,Porygon,279,Trace,Normal,The Pokémon copies a foe's Ability.
+137,Porygon,53,Download,Normal,Adjusts power according to a foe's defenses.
+137,Porygon,5,Analytic,Hidden,Boosts move power when the Pokémon moves last.
+138,Omanyte,258,Swift Swim,Normal,Boosts the Pokémon's Speed in rain.
+138,Omanyte,221,Shell Armor,Normal,The Pokémon is protected against critical hits.
+138,Omanyte,297,Weak Armor,Hidden,Physical attacks lower Defense and raise Speed.
+139,Omastar,258,Swift Swim,Normal,Boosts the Pokémon's Speed in rain.
+139,Omastar,221,Shell Armor,Normal,The Pokémon is protected against critical hits.
+139,Omastar,297,Weak Armor,Hidden,Physical attacks lower Defense and raise Speed.
+140,Kabuto,258,Swift Swim,Normal,Boosts the Pokémon's Speed in rain.
+140,Kabuto,17,Battle Armor,Normal,The Pokémon is protected against critical hits.
+140,Kabuto,297,Weak Armor,Hidden,Physical attacks lower Defense and raise Speed.
+141,Kabutops,258,Swift Swim,Normal,Boosts the Pokémon's Speed in rain.
+141,Kabutops,17,Battle Armor,Normal,The Pokémon is protected against critical hits.
+141,Kabutops,297,Weak Armor,Hidden,Physical attacks lower Defense and raise Speed.
+142,Aerodactyl,201,Rock Head,Normal,Protects the Pokémon from recoil damage.
+142,Aerodactyl,178,Pressure,Normal,The Pokémon raises the foe's PP usage.
+142,Aerodactyl,286,Unnerve,Hidden,Makes the foe nervous and unable to eat Berries.
+143,Snorlax,108,Immunity,Normal,Prevents the Pokémon from getting poisoned.
+143,Snorlax,272,Thick Fat,Normal,Ups resistance to Fire- and Ice-type moves.
+143,Snorlax,81,Gluttony,Hidden,Encourages the early use of a held Berry.
+144,Articuno,178,Pressure,Normal,The Pokémon raises the foe's PP usage.
+144,Articuno,229,Snow Cloak,Hidden,Raises evasion in a hailstorm.
+145,Zapdos,178,Pressure,Normal,The Pokémon raises the foe's PP usage.
+145,Zapdos,241,Static,Hidden,Contact with the Pokémon may cause paralysis.
+146,Moltres,178,Pressure,Normal,The Pokémon raises the foe's PP usage.
+146,Moltres,67,Flame Body,Hidden,Contact with the Pokémon may burn the attacker.
+147,Dratini,219,Shed Skin,Normal,The Pokémon may heal its own status problems.
+147,Dratini,136,Marvel Scale,Hidden,Ups Defense if there is a status problem.
+148,Dragonair,219,Shed Skin,Normal,The Pokémon may heal its own status problems.
+148,Dragonair,136,Marvel Scale,Hidden,Ups Defense if there is a status problem.
+149,Dragonite,112,Inner Focus,Normal,The Pokémon is protected from flinching.
+149,Dragonite,148,Multiscale,Hidden,Reduces damage when HP is full.
+150,Mewtwo,178,Pressure,Normal,The Pokémon raises the foe's PP usage.
+150,Mewtwo,286,Unnerve,Hidden,Makes the foe nervous and unable to eat Berries.
+151,Mew,261,Synchronize,Normal,"Passes a burn, poison, or paralysis to the foe."

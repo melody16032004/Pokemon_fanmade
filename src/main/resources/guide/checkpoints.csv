@@ -1,0 +1,4 @@
+CheckpointID,GridX,GridY,LocalCol,LocalRow,Direction
+0,0,0,20,24,down
+1,14,0,23,16,up
+2,28,0,23,16,up

@@ -1,0 +1,12 @@
+Tên_Icon,X,Y,Width,Height
+/res/gui/battle-hud.png
+black_box,6,312,800,115
+ability_line,673,15,135,8
+party_slot,3,146,207,47
+party_slot_active,219,258,207,47
+party_slot_disabled,3,258,207,47
+party_slot_hover,3,201,207,47
+cancel_button,219,209,94,27
+cancel_button_hover,219,178,94,27
+confirm_button,425,209,94,27
+confirm_button_hover,425,178,94,27

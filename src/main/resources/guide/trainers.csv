@@ -1,0 +1,16 @@
+TrainerID,TrainerClass,Name,BaseReward,DefeatDialogID,IsDefeated,SightUp,SightDown,SightLeft,SightRight
+bug_catcher_0,Bug Catcher,Rick,72,bug_catcher_0_defeated,true,7,0,7,5
+bug_catcher_1,Bug Catcher,Doug,84,bug_catcher_1_defeated,true,5,5,5,5
+bug_catcher_2,Bug Catcher,Anthony,96,bug_catcher_2_defeated,true,3,2,5,5
+bug_catcher_3,Bug Catcher,Charlie,84,bug_catcher_3_defeated,true,0,8,5,5
+bug_catcher_4,Bug Catcher,Sammy,108,bug_catcher_4_defeated,true,5,5,6,0
+camper_m_0,Camper,Liam,220,camper_m_0_defeated,true,0,0,0,6
+gym_leader_0,Gym Leader,Brock,1400,gym_leader_0_postbattle,true,0,0,0,0
+lass_0,Lass,Janice,144,,true,0,0,8,0
+bug_catcher_5,Bug Catcher,Colton,120,,true,0,0,0,6
+youngster_3,Youngster,Ben,176,,true,0,5,0,0
+bug_catcher_6,Bug Catcher,Greg,108,,true,0,5,0,0
+youngster_4,Youngster,Calvin,224,,true,0,0,7,0
+lass_1,Lass,Sally,160,,true,0,0,8,0
+bug_catcher_7,Bug Catcher,James,132,,true,0,0,0,8
+lass_2,Lass,Robin,224,,true,3,3,2,2
